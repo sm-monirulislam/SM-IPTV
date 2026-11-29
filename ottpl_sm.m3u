@@ -1,0 +1,223 @@
+#EXTM3U
+#=================================
+# Developed by: Monirul Islam
+# Telegram: https://t.me/sm_iptv_bd
+# Last Updated: 04:30:53 PM 29-11-2026 (BD Time)
+# All channel : 76
+#=================================
+
+#EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
+#EXTINF:-1 tvg-id="sony_sports_ten_5_hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_35c210582ce0f2725636ea0b92623692_goplay_thumbnail_0008_sony_sports_ten_5_hd.jpg",Sony Sports Ten 5 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+
+#EXTINF:-1 tvg-id="sony_sports_ten_2_hd" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_92ae3e1f9f72a23d7435dc75a32c98bf_goplay_thumbnail_0002_sony_sports_ten_2_hd.jpg",Sony Sports Ten 2 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
+#EXTINF:-1 tvg-id="sony_sports_ten_1_hd" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_af6fa94170db0440e5fb2e94d8e78ad2_goplay_thumbnail1.jpg",Sony Sports Ten 1 HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+#EXTINF:-1 tvg-id="euro_sport_hd" tvg-name="Euro Sport HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a4ea42a165b75f1bdc41852e20ebe446_goplay_euro_sports_hd.png",Euro Sport HD
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-id="star_news_hd" tvg-name="Star News HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ac1c088b56d992a6644ceaf52c85037e_goplay_star_news_bangladesh_logo.webp",Star News HD
+https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8
+
+#EXTINF:-1 tvg-id="kbs_world" tvg-name="KBS World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_2451ada72fcf1bd5a847a83c3a3ae860_goplay_thumbnail_1.png",KBS World
+https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8
+
+#EXTINF:-1 tvg-id="nhk_world" tvg-name="NHK World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_a2f575cc18fd04612c17abb908b14a6c_goplay_nhk_world.png",NHK World
+https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8
+
+#EXTINF:-1 tvg-id="cna" tvg-name="CNA" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_d059425e25c48416a4c968db0c9b02c6_goplay_cna_new_logosvg.webp",CNA
+https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8
+
+#EXTINF:-1 tvg-id="cnn" tvg-name="CNN" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1dcd2141e57fbf909cf78b9c5e450900_goplay_cnn.png",CNN
+https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8
+
+#EXTINF:-1 tvg-id="jamuna_tv" tvg-name="Jamuna TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0eb593da126b3f5586b07523213cada9_goplay_jamuna_tv_logosvg.webp",Jamuna TV
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
+
+#EXTINF:-1 tvg-id="channel_24" tvg-name="Channel 24" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_434a11def0d35c6d5f3e170b2e7fdaef_goplay_logo_of_channel_24_bangladeshsvg.png",Channel 24
+https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
+
+#EXTINF:-1 tvg-id="independent_tv" tvg-name="Independent TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a16607ae021b9ae68a7c7da96ef08520_goplay_independent_tv.png",Independent TV
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
+
+#EXTINF:-1 tvg-id="france_24" tvg-name="France 24" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_1594f96d96e49af1ca184865917f715e_goplay_france_24_logo_2013svg.png",France 24
+https://drk6xq0vhn.gpcdn.net/hls/france24.m3u8
+
+#EXTINF:-1 tvg-id="euro_news" tvg-name="Euro News" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_6cbab33ce2fd023aa84a1eefec8013c7_goplay_euro_news.png",Euro News
+https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8
+
+#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9d6db58c5e73dbe4cba8b1f2103ff37a_goplay_cgtn.png",CGTN
+https://drk6xq0vhn.gpcdn.net/hls/cgtn.m3u8
+
+#EXTINF:-1 tvg-id="tv5_monde" tvg-name="TV5 Monde" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9250dd584e0d0121c45229a193c4d40e_goplay_tv5monde_logo.png",TV5 Monde
+https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8
+
+#EXTINF:-1 tvg-id="trt_world" tvg-name="TRT World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_83dc7d7a1d636aa9045e8d58d45fd0ff_goplay_trt_world.png",TRT World
+https://drk6xq0vhn.gpcdn.net/hls/trt_world.m3u8
+
+#EXTINF:-1 tvg-id="russia_today" tvg-name="Russia Today" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_f307f5f0cf1a3d3f8d08b0047f36de5e_goplay_rt.png",Russia Today
+https://drk6xq0vhn.gpcdn.net/hls/russia_today.m3u8
+
+#EXTINF:-1 tvg-id="dw_tv_asia" tvg-name="DW TV ASIA" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_d0091751bd40d9a64143e905b3346143_goplay_dw.png",DW TV ASIA
+https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8
+
+#EXTINF:-1 tvg-id="rtr_planeta" tvg-name="RTR Planeta" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_0b2d3557dc4d9f2662efadb9babcbad7_goplay_rtr_planeta.png",RTR Planeta
+https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8
+
+#EXTINF:-1 tvg-id="zee_anmol" tvg-name="Zee Anmol" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_91e5c02f768a89fd2261c4863ff3667b_goplay_1f05eec6_0454_4932_b8b5_4fc57f1ad78d.png",Zee Anmol
+https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
+
+#EXTINF:-1 tvg-id="zee_cafe_hd" tvg-name="Zee Cafe HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_3f444c12fb8036e614a6480fe0d98d6e_goplay_thumbnail.jpg",Zee Cafe HD
+https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8
+
+#EXTINF:-1 tvg-id="zee_bangla" tvg-name="Zee Bangla" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_490166c66a4c6e6f960157aa423297cb_goplay_thumbnail.jpg",Zee Bangla
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
+
+#EXTINF:-1 tvg-id="sony_aath" tvg-name="Sony Aath" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_6256cf08603c88eeede97c20d3daae16_goplay_sony_aath.png",Sony Aath
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+
+#EXTINF:-1 tvg-id="sony_sab_hd" tvg-name="Sony SAB HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_c5e3559930815055197d5346fa49fbbf_goplay_thumbnail.jpg",Sony SAB HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
+
+#EXTINF:-1 tvg-id="sony_entertainmaint_hd" tvg-name="Sony Entertainmaint HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/05/thumbnails_408aac7163ee7acbd61e1e83e0123527_goplay_thumbnail_copy.jpg",Sony Entertainmaint HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
+
+#EXTINF:-1 tvg-id="sony_entertainmaint_sd" tvg-name="Sony Entertainmaint SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_bc7401c38451eefbe0fbc092f62d99cb_goplay_thumbnail.jpg",Sony Entertainmaint SD
+https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8
+
+#EXTINF:-1 tvg-id="zee_tv" tvg-name="Zee TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3de6884775556b76a0b53b487f2c2f2a_goplay_zee_tv_2025.png",Zee TV
+https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
+
+#EXTINF:-1 tvg-id="and_tv" tvg-name="And TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c8363d40c03860dd54ec8ce5dfe7d2_goplay_tv_2025svg.png",And TV
+https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
+
+#EXTINF:-1 tvg-id="hum_tv" tvg-name="Hum TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_e06d0f8c28fe786e08af5fef0401be0d_goplay_1765932.png",Hum TV
+https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
+
+#EXTINF:-1 tvg-id="hum_sitarey" tvg-name="Hum Sitarey" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png",Hum Sitarey
+https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+
+#EXTINF:-1 tvg-id="islamic_tv" tvg-name="Islamic TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_9153c795d2b51244806746e3f2bea9b2_goplay_new_logo.png",Islamic TV
+https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
+
+#EXTINF:-1 tvg-id="channel_1_hd" tvg-name="Channel 1 HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_3d9200857004e4c889256ff6a962dc83_goplay_czanel_oozaner_logo.png",Channel 1 HD
+https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
+
+#EXTINF:-1 tvg-id="channel_s_hd" tvg-name="Channel S HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",Channel S HD
+https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
+
+#EXTINF:-1 tvg-id="rajdhani_tv" tvg-name="Rajdhani TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/02/18/images_1fedf13c4c31fe5b775188e77be9320d_goplay_thumbnail.jpg",Rajdhani TV
+https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
+
+#EXTINF:-1 tvg-id="nexus_tv" tvg-name="Nexus TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_484e415f29a96429ceb5caab40bc6e64_goplay_nexus_tv_thumbnail.jpg",Nexus TV
+https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
+
+#EXTINF:-1 tvg-id="mohona_tv" tvg-name="Mohona TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_a05838feeaf2e8a3fcb97ccdbed08135_goplay_mohona_tv_thumbnail.jpg",Mohona TV
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
+
+#EXTINF:-1 tvg-id="global_tv_hd" tvg-name="Global TV HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",Global TV HD
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
+
+#EXTINF:-1 tvg-id="channel_9" tvg-name="Channel 9" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
+https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
+
+#EXTINF:-1 tvg-id="bijoy_tv" tvg-name="Bijoy TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_9e8659752403fc02569b1498da0a6dc9_goplay_bijoy_tv.png",Bijoy TV
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+
+#EXTINF:-1 tvg-id="bangla_tv_hd" tvg-name="Bangla TV HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_59436f12f311b2604377b053404dec39_goplay_bangla_tv.png",Bangla TV HD
+https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
+
+#EXTINF:-1 tvg-id="asian_tv" tvg-name="Asian TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_76232b33acf48c015f1aecf7ee823b15_goplay_asian_tv_changed.png",Asian TV
+https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
+
+#EXTINF:-1 tvg-id="al_jazeera" tvg-name="Al Jazeera" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_ffa66f6c95774c36936ff28678431ef7_goplay_aljazeera.png",Al Jazeera
+https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8
+
+#EXTINF:-1 tvg-id="cartoon_network_hd" tvg-name="Cartoon Network HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b299095de3e172c50d5aed933c0cde4e_goplay_cn_hd.png",Cartoon Network HD
+https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8
+
+#EXTINF:-1 tvg-id="discovery_hd" tvg-name="Discovery HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
+https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
+
+#EXTINF:-1 tvg-id="ifilm" tvg-name="Ifilm" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_051cb21d4a66fd2d5a8cc36df5fb3c5d_goplay_irib_ifilm.webp",Ifilm
+https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8
+
+#EXTINF:-1 tvg-id="zing_sd" tvg-name="Zing SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_1a3929a056d16fc2e291a1dbc6efe9bd_goplay_b7d41c66_4a92_4220_82f2_3b2dd2886560.png",Zing SD
+https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
+
+#EXTINF:-1 tvg-id="zee_action" tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_5926bf808102e1229a5ca88eef70f851_goplay_zee_action_2025svg.webp",Zee Action
+https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
+
+#EXTINF:-1 tvg-id="zee_bangla_cinema" tvg-name="Zee Bangla Cinema" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg",Zee Bangla Cinema
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
+
+#EXTINF:-1 tvg-id="sony_max" tvg-name="Sony Max" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_e32e56760c9238d54c4d083eba29bbd9_goplay_thumbnail.jpg",Sony Max
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
+
+#EXTINF:-1 tvg-id="sony_pix_hd" tvg-name="Sony Pix HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_651fa871861df50c04ffe8046e94c946_goplay_thumbnail.jpg",Sony Pix HD
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
+
+#EXTINF:-1 tvg-id="b4u_music" tvg-name="B4u Music" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_412382642cb04f0ba233cfedca6163c1_goplay_b4u_music.png",B4u Music
+https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
+
+#EXTINF:-1 tvg-id="b4u_movies" tvg-name="B4u Movies" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_cff5bacfcff1a3652523af1bf377c3d4_goplay_b4u_movies_apac.png",B4u Movies
+https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
+
+#EXTINF:-1 tvg-id="zee_cinema_hd" tvg-name="Zee Cinema HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_008c9c1d3cb1877558402e77186779ca_goplay_1920x1080listb0707389e11d47edb651c329f76a0755.webp",Zee Cinema HD
+https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8
+
+#EXTINF:-1 tvg-id="and_picture" tvg-name="And Picture" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png",And Picture
+https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8
+
+#EXTINF:-1 tvg-id="movie_bangla" tvg-name="Movie Bangla" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_3e8f47cddd77211f31f2bbff01514abf_goplay_moviebanglatv_logo_2.png",Movie Bangla
+https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8
+
+#EXTINF:-1 tvg-id="lotus_macau" tvg-name="Lotus Macau" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_b14212708a6487d774cad15c8bfcfeb5_goplay_lotus_macau.png",Lotus Macau
+https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8
+
+#EXTINF:-1 tvg-id="sony_max_2" tvg-name="Sony Max 2" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_a44175bbeaf80906baf0af347ddfdf45_goplay_sony_max_2.png",Sony Max 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+
+#EXTINF:-1 tvg-id="sony_max_hd" tvg-name="Sony Max HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/15/images_d0973e7bddfb87c002039249990c654b_goplay_sony_set_max.png",Sony Max HD
+https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+
+#EXTINF:-1 tvg-id="saudi_sunnah" tvg-name="Saudi Sunnah" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_fa345add92998f7f3b470b7e553d0e80_goplay_saudi_sunnah_tv_2009.webp",Saudi Sunnah
+https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8
+
+#EXTINF:-1 tvg-id="saudi_quran" tvg-name="Saudi Quran" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c8c671768617f611928fc6370678eeab_goplay_kna_alkran_alkrymsvg.png",Saudi Quran
+https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
+
+#EXTINF:-1 tvg-id="hum_masala" tvg-name="Hum Masala" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png",Hum Masala
+https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
+
+#EXTINF:-1 tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India
+https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
+
+#EXTINF:-1 tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD
+https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
+
+#EXTINF:-1 tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD
+https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
+#EXTINF:-1 tvg-id="discovery_science" tvg-name="Discovery Science" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png",Discovery Science
+https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
+
+#EXTINF:-1 tvg-id="animal_planet_hd" tvg-name="Animal Planet HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png",Animal Planet HD
+https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
+
+#EXTINF:-1 tvg-id="discovery_sd" tvg-name="Discovery SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",Discovery SD
+https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
+
+#EXTINF:-1 tvg-id="animal_planet_sd" tvg-name="Animal Planet SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",Animal Planet SD
+https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
+
+#EXTINF:-1 tvg-id="arirang_world" tvg-name="Arirang World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",Arirang World
+https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8
+
+#EXTINF:-1 tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD
+https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8
