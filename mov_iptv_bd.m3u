@@ -1,4 +1,13 @@
 #EXTM3U
+#=================================
+# Playlist name : BD ISP SERVER 
+# Developed by: Monirul Islam
+# Telegram group : https://t.me/sm_iptv_bd
+# Last Updated: 09:00:06 PM 22-11-2026 (BD Time)
+# All channel : 100+
+#=================================
+
+#EXTM3U
 
 #EXTINF:-1 tvg-id="t_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-T-SPORTS-HD.png" group-title="Sports",T Sports HD
 https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_hd/index.m3u8
