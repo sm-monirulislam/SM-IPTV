@@ -7,451 +7,453 @@
 # All channel : 100+
 #=================================
 
+
+
 #EXTM3U
 
 #EXTINF:-1 tvg-id="t_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-T-SPORTS-HD.png" group-title="Sports",T Sports HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=t_sports_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="btv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-BTV.HD.png" group-title="Entertainment",BTV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/btv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=btv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="somoy_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SOMOY.TV.HD.png" group-title="News",Somoy TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/somoy_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=somoy_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_ten_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS.1HD.png" group-title="Sports",Sony TEN 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_ten_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_ten_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS2.HD.png" group-title="Sports",Sony TEN 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_ten_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_ten_3_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.SPORTS.3.png" group-title="Sports",Sony TEN 3 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_3_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_ten_3_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_ten_5_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY-SPORTS.5HD.png" group-title="Sports",Sony TEN 5 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_ten_5_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_ten_5_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS1.HD.png" group-title="Sports",Star Sports 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_sports_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS2.HD.png" group-title="Sports",Star Sports 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_sports_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="gazi_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-GAZI.TV.HD.png" group-title="Entertainment",Gazi TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/gazi_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=gazi_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="jalsha_movies_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-JALSHA.MOVIES.HD.png" group-title="Movies",Jalsha Movies HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/jalsha_movies_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=jalsha_movies_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_jalsha_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.JALSHA.HD.png" group-title="Entertainment",Star Jalsha HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_jalsha_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_jalsha_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_bangla_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ZEE.BANGLA.HD.png" group-title="Entertainment",Zee Bangla HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_bangla_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_bangla_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_plus_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.PLUS.HD.png" group-title="Entertainment",Star Plus HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_plus_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_plus_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_movies_select_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.MOVIES.SEL.HD.png" group-title="Movies",Star Movies Select HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_movies_select_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_movies_select_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_gold_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.GOLD.HD.png" group-title="Movies",Star Gold HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_gold_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_gold_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_cinema_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ZEE.CINEMA.HD.png" group-title="Movies",Zee Cinema HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_cinema_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_cinema_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_aath" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.AAT.png" group-title="Entertainment",Sony Aath
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_aath/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_aath&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nagorik_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NAGORIK.TV.HD.png" group-title="Entertainment",Nagorik TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nagorik_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nagorik_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sangeet_bangla" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-182.png" group-title="Entertainment",Sangeet Bangla
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sangeet_bangla/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sangeet_bangla&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_sports_select_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS.SEL.2.HD.png" group-title="Sports",Star Sports Select 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_select_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_sports_select_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_sports_select_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.SPORTS-SEL1.HD.png" group-title="Sports",Star Sports Select 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_select_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_sports_select_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="colors_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-COLORS.HD.png" group-title="Entertainment",Colors HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=colors_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ptv_home" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-ptv-home.png" group-title="Entertainment",PTV Home
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ptv_home/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ptv_home&sm=.m3u8
 
 #EXTINF:-1 tvg-id="unite8_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-unite8-2.png" group-title="Sports",Unite8 Sports 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/unite8_sports_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=unite8_sports_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bein_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-101.png" group-title="Sports",beIN Sports 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bein_sports_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="cartoon_network_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-CARTON.NETWORK.HD.png" group-title="Kids",Cartoon Network HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/cartoon_network_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=cartoon_network_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bein_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-bein2.png" group-title="Sports",beIN Sports 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bein_sports_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sky_sports_cricket_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-219.png" group-title="Sports",Sky Sports Cricket HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sky_sports_cricket_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sky_sports_cricket_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_sports_3" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR-SPORTS.3.png" group-title="Sports",Star Sports 3
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_sports_3/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_sports_3&sm=.m3u8
 
 #EXTINF:-1 tvg-id="eurosport_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-EUROSPORTS.HD.png" group-title="Sports",Eurosport HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/eurosport_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=eurosport_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="a_sports_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-A.SPORTS.HD.png" group-title="Sports",A Sports HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/a_sports_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=a_sports_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="news_24" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NEWS.24.png" group-title="News",News 24
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/news_24/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=news_24&sm=.m3u8
 
 #EXTINF:-1 tvg-id="dbc_news_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-DBC.NEWS.HD.png" group-title="News",DBC News HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/dbc_news_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=dbc_news_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="independent_tv" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-INDEPENDENT.TV.png" group-title="News",Independent TV
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/independent_tv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=independent_tv&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sangsad_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SANGSAD.TV.HD.png" group-title="News",Sangsad TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sangsad_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sangsad_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ekattor_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-EKATTOR.TV.HD.png" group-title="News",Ekattor TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ekattor_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ekattor_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="channel_24_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-CHANNEL.24.HD.png" group-title="News",Channel 24 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/channel_24_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=channel_24_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="atn_news_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ATN.NEWS.HD.png" group-title="News",ATN News HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/atn_news_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=atn_news_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="al_jazeera_news" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ALJAZEERA.HD.png" group-title="News",Al Jazeera News
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/al_jazeera_news/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=al_jazeera_news&sm=.m3u8
 
 #EXTINF:-1 tvg-id="dw_news_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-DW.NEWS.HD.png" group-title="News",DW News HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/dw_news_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=dw_news_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="geo_news_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-GEO.NEWS.HD.png" group-title="News",Geo News HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/geo_news_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=geo_news_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_bangla_sonar" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-131.png" group-title="Entertainment",Zee Bangla Sonar
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_bangla_sonar/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_bangla_sonar&sm=.m3u8
 
 #EXTINF:-1 tvg-id="khushboo_bangla" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-236.png" group-title="Entertainment",Khushboo Bangla
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/khushboo_bangla/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=khushboo_bangla&sm=.m3u8
 
 #EXTINF:-1 tvg-id="akash_bangla" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-269.png" group-title="Entertainment",Akash Bangla
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/akash_bangla/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=akash_bangla&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ntv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NTV.HD.png" group-title="Entertainment",NTV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ntv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ntv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="colors_bangla_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-COLORS.BANGLA.HD.png" group-title="Entertainment",Colors Bangla HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_bangla_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=colors_bangla_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="btv_chattogram" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-243.png" group-title="Entertainment",BTV Chattogram
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/btv_chattogram/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=btv_chattogram&sm=.m3u8
 
 #EXTINF:-1 tvg-id="channel_9_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-271.png" group-title="Entertainment",Channel 9 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/channel_9_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=channel_9_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="channel_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/mm-channel1.png" group-title="Entertainment",Channel 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/channel_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=channel_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="enterr10_bangla" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ENTER10.BANGLA.png" group-title="Entertainment",Enterr10 Bangla
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/enterr10_bangla/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=enterr10_bangla&sm=.m3u8
 
 #EXTINF:-1 tvg-id="asian_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-5.png" group-title="Entertainment",Asian TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/asian_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=asian_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bangla_vision" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-BANGLA.VISION.HD.png" group-title="Entertainment",Bangla Vision
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bangla_vision/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bangla_vision&sm=.m3u8
 
 #EXTINF:-1 tvg-id="channel_i_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-CHANNEL.I.HD.png" group-title="Entertainment",Channel i HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/channel_i_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=channel_i_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="atn_bangla_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ATN.BANGLA.HD.png" group-title="Entertainment",ATN Bangla HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/atn_bangla_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=atn_bangla_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="boishakhi_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-BOISAKHI.TV.HD.png" group-title="Entertainment",Boishakhi TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/boishakhi_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=boishakhi_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bangla_tv" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-BANGLA.TV.HD.png" group-title="Entertainment",Bangla TV
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bangla_tv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bangla_tv&sm=.m3u8
 
 #EXTINF:-1 tvg-id="deepto_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-DEEPTOTV.HD.png" group-title="Entertainment",Deepto TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/deepto_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=deepto_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ekushey_tv" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-EKUSHEY-TV.png" group-title="Entertainment",Ekushey TV
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ekushey_tv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ekushey_tv&sm=.m3u8
 
 #EXTINF:-1 tvg-id="colors_infinity_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-110.png" group-title="Entertainment",Colors Infinity HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_infinity_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=colors_infinity_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_entertainment_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.ENT.HD.png" group-title="Entertainment",Sony Entertainment HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_entertainment_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_entertainment_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_bangla_cinema" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ZEE.BANGLA.CINEMA.png" group-title="Entertainment",Zee Bangla Cinema
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_bangla_cinema/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_bangla_cinema&sm=.m3u8
 
 #EXTINF:-1 tvg-id="colors_bangla_cinema" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-COLORS.BANGLA.CINEMA.png" group-title="Entertainment",Colors Bangla Cinema
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_bangla_cinema/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=colors_bangla_cinema&sm=.m3u8
 
 #EXTINF:-1 tvg-id="romedy_now" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ROMEDY.NOW.png" group-title="Movies",Romedy Now
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/romedy_now/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=romedy_now&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_movies_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.MOVIES.HD.png" group-title="Movies",Star Movies HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_movies_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_movies_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="mn_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-MN.PLUS.HD.png" group-title="Movies",MN+ HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/mn_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=mn_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="movies_now_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-MOVIES.NOW.HD.png" group-title="Movies",Movies Now HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/movies_now_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=movies_now_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_gold_select_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-STAR.GOLD.SEL.HD.png" group-title="Movies",Star Gold Select HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_gold_select_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_gold_select_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="colors_cineplex_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-COLORS.CINEPLEX.HD.png" group-title="Movies",Colors Cineplex HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_cineplex_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=colors_cineplex_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="pictures_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ANT.PICTURS.HD.png" group-title="Movies",&Pictures HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/pictures_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=pictures_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_max_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.MAX.HD.png" group-title="Movies",Sony Max HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_max_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_max_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="duronto_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-DURANTA.TV.HD.png" group-title="Kids",Duronto TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/duronto_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=duronto_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="disney_international_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-248.png" group-title="Kids",Disney International HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/disney_international_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=disney_international_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="disney_channel" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-200.png" group-title="Kids",Disney Channel
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/disney_channel/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=disney_channel&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nick_jr" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NICK.JR.png" group-title="Kids",Nick Jr
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nick_jr/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nick_jr&sm=.m3u8
 
 #EXTINF:-1 tvg-id="peace_tv_bangla_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-PEACE.TV.BANGLA.HD.png" group-title="Islamic",Peace TV Bangla HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/peace_tv_bangla_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=peace_tv_bangla_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="iqraa_tv_bangla" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ASH-324.png" group-title="Islamic",Iqraa TV Bangla
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/iqraa_tv_bangla/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=iqraa_tv_bangla&sm=.m3u8
 
 #EXTINF:-1 tvg-id="tlc_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-TLC.HD.png" group-title="Discover",TLC HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/tlc_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=tlc_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nat_geo_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NATGEO.HD.png" group-title="Discover",Nat Geo HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nat_geo_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nat_geo_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="discovery_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-DISCOVERY.HD.png" group-title="Discover",Discovery HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/discovery_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=discovery_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nat_geo_wild_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-NATGEO.WILD.HD.png" group-title="Discover",Nat Geo Wild HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nat_geo_wild_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nat_geo_wild_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="animal_planet_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-ANIMAL.PLANET.HD.png" group-title="Discover",Animal Planet HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/animal_planet_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=animal_planet_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_bbc_earth_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-SONY.BBC.EARTH.HD.png" group-title="Discover",Sony BBC Earth HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_bbc_earth_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_bbc_earth_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="history_tv18_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-HISTORY.TV.18.HD.png" group-title="Discover",History TV18 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/history_tv18_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=history_tv18_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="travelxp_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-TRAVELXP.HD.png" group-title="Discover",TravelXP HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/travelxp_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=travelxp_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="aaj_tak_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-220.png" group-title="News",Aaj Tak HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/aaj_tak_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=aaj_tak_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="abp_news" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-143.png" group-title="News",ABP News
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/abp_news/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=abp_news&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bbc_world" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-107.png" group-title="News",BBC World
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bbc_world/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bbc_world&sm=.m3u8
 
 #EXTINF:-1 tvg-id="cnn_international" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-108.png" group-title="News",CNN International
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/cnn_international/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=cnn_international&sm=.m3u8
 
 #EXTINF:-1 tvg-id="desh_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-18.png" group-title="Entertainment",Desh TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/desh_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=desh_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="my_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-32.png" group-title="Entertainment",My TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/my_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=my_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ndtv_india" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-267.png" group-title="News",NDTV India
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ndtv_india/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ndtv_india&sm=.m3u8
 
 #EXTINF:-1 tvg-id="r_bangla_news" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-136.png" group-title="News",R. Bangla News
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/r_bangla_news/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=r_bangla_news&sm=.m3u8
 
 #EXTINF:-1 tvg-id="samaa_news" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-282.png" group-title="News",Samaa News
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/samaa_news/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=samaa_news&sm=.m3u8
 
 #EXTINF:-1 tvg-id="satv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-40.png" group-title="Entertainment",SATV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/satv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=satv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="t_sports_full_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-205.png" group-title="Sports",T Sports Full HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_full_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=t_sports_full_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-222.png" group-title="Sports",Ten Cricket HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ten_cricket_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ten_cricket_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="tnt_sports_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-218.png" group-title="Sports",TNT Sports 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=tnt_sports_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="tnt_sports_3_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-223.png" group-title="Sports",TNT Sports 3 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_3_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=tnt_sports_3_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="tnt_sports_4_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-227.png" group-title="Sports",TNT Sports 4 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/tnt_sports_4_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=tnt_sports_4_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="willow_cricket_2_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-144.png" group-title="Sports",Willow Cricket 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/willow_cricket_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=willow_cricket_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_news_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/ash-135.png" group-title="News",Zee News HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_news_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_news_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="b4u_music" tvg-logo="" group-title="Music",B4U Music
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/b4u_music/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=b4u_music&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bein_sports_usa_hd" tvg-logo="" group-title="Sports",beIN Sports USA HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bein_sports_usa_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bein_sports_usa_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="boisakhi_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-BOISAKHI.TV.HD.png" group-title="Entertainment",Boisakhi TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/boisakhi_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=boisakhi_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="cartoon_network_sd" tvg-logo="" group-title="Kids",Cartoon Network SD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/cartoon_network_sd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=cartoon_network_sd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="cinema_world" tvg-logo="" group-title="Movies",Cinema World
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/cinema_world/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=cinema_world&sm=.m3u8
 
 #EXTINF:-1 tvg-id="green_entertainment_hd" tvg-logo="" group-title="Entertainment",Green Entertainment HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/green_entertainment_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=green_entertainment_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="hindi_hits_hd" tvg-logo="" group-title="Music",Hindi Hits HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/hindi_hits_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=hindi_hits_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="mohona_tv_hd" tvg-logo="" group-title="Entertainment",Mohona TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/mohona_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=mohona_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nbc_golf_hd" tvg-logo="" group-title="Sports",NBC Golf HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nbc_golf_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nbc_golf_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ndtv_24x7" tvg-logo="" group-title="News",NDTV 24x7
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ndtv_24x7/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ndtv_24x7&sm=.m3u8
 
 #EXTINF:-1 tvg-id="panorama" tvg-logo="" group-title="Entertainment",Panorama
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/panorama/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=panorama&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sky_sports_golf_hd" tvg-logo="" group-title="Sports",Sky Sports Golf HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sky_sports_golf_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sky_sports_golf_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sub_tv_hd" tvg-logo="" group-title="Entertainment",Sub TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sub_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sub_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="unite8_sports_1_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-UNITE8.1.HD.png" group-title="Sports",Unite8 Sports 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/unite8_sports_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=unite8_sports_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="willow_cricket_1_hd" tvg-logo="" group-title="Sports",Willow Cricket 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/willow_cricket_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=willow_cricket_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="nick_sd" tvg-logo="" group-title="Kids",Nick SD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/nick_sd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=nick_sd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="star_gold_2_hd" tvg-logo="" group-title="Movies",Star Gold 2 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_gold_2_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=star_gold_2_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sonic" tvg-logo="" group-title="Kids",Sonic
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sonic/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sonic&sm=.m3u8
 
 #EXTINF:-1 tvg-id="jamuna_tv" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-JAMUNA.TV.png" group-title="News",Jamuna TV
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/jamuna_tv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=jamuna_tv&sm=.m3u8
 
 #EXTINF:-1 tvg-id="maasranga_tv_hd" tvg-logo="https://logo.sm-iptv.xyz/live-logos/fg-web-MASRANGA.TV.HD.png" group-title="Entertainment",Maasranga TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/maasranga_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=maasranga_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="9xm_music" tvg-logo="" group-title="Music",9XM Music
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/9xm_music/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=9xm_music&sm=.m3u8
 
 #EXTINF:-1 tvg-id="flix_hd" tvg-logo="" group-title="Movies",&flix HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/flix_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=flix_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="prive_hd" tvg-logo="" group-title="Movies",&Prive HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/prive_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=prive_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="axn_hd" tvg-logo="" group-title="Entertainment",AXN HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/axn_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=axn_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bbc_earth_hd" tvg-logo="" group-title="Discover",BBC Earth HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bbc_earth_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bbc_earth_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="bbc_news" tvg-logo="" group-title="News",BBC News
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/bbc_news/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bbc_news&sm=.m3u8
 
 #EXTINF:-1 tvg-id="disney_junior" tvg-logo="" group-title="Kids",Disney Junior
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/disney_junior/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=disney_junior&sm=.m3u8
 
 #EXTINF:-1 tvg-id="etv_bal_bharat" tvg-logo="" group-title="Kids",ETV Bal Bharat
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/etv_bal_bharat/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=etv_bal_bharat&sm=.m3u8
 
 #EXTINF:-1 tvg-id="hum_masala" tvg-logo="" group-title="Entertainment",Hum Masala
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/hum_masala/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=hum_masala&sm=.m3u8
 
 #EXTINF:-1 tvg-id="hum_tv" tvg-logo="" group-title="Entertainment",Hum TV
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/hum_tv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=hum_tv&sm=.m3u8
 
 #EXTINF:-1 tvg-id="lotus_tv_hd" tvg-logo="" group-title="Entertainment",Lotus TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/lotus_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=lotus_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="madani_tv_hd" tvg-logo="" group-title="Islamic",Madani TV HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/madani_tv_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=madani_tv_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="mnx_hd" tvg-logo="" group-title="Movies",MNX HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/mnx_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=mnx_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="mtv_india" tvg-logo="" group-title="Music",MTV India
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/mtv_india/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=mtv_india&sm=.m3u8
 
 #EXTINF:-1 tvg-id="music_india" tvg-logo="" group-title="Music",Music India
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/music_india/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=music_india&sm=.m3u8
 
 #EXTINF:-1 tvg-id="pogo" tvg-logo="" group-title="Kids",Pogo
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/pogo/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=pogo&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="" group-title="Movies",Sony Pix HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_pix_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_pix_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_sports_4" tvg-logo="" group-title="Sports",Sony Sports 4
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_sports_4/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_sports_4&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sony_yay" tvg-logo="" group-title="Kids",Sony Yay
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sony_yay/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sony_yay&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ssc_sports_1_hd" tvg-logo="" group-title="Sports",SSC Sports 1 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ssc_sports_1_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ssc_sports_1_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="ssc_sports_5_hd" tvg-logo="" group-title="Sports",SSC Sports 5 HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/ssc_sports_5_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ssc_sports_5_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="sun_bangla_hd" tvg-logo="" group-title="Entertainment",Sun Bangla HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/sun_bangla_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=sun_bangla_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="super_hungama" tvg-logo="" group-title="Kids",Super Hungama
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/super_hungama/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=super_hungama&sm=.m3u8
 
 #EXTINF:-1 tvg-id="xplor_hd" tvg-logo="" group-title="Discover",Xplor HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/xplor_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=xplor_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zee_cafe_hd" tvg-logo="" group-title="Entertainment",Zee Cafe HD
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zee_cafe_hd/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zee_cafe_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zing_music" tvg-logo="" group-title="Music",Zing Music
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zing_music/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zing_music&sm=.m3u8
 
 #EXTINF:-1 tvg-id="zoom_music" tvg-logo="" group-title="Music",Zoom Music
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/zoom_music/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=zoom_music&sm=.m3u8
