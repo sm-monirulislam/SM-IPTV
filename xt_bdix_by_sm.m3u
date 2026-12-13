@@ -1,5 +1,12 @@
 #EXTM3U
 
+#EXTM3U
+#=================================
+# Developed by: Monirul Islam
+# Telegram: https://t.me/sm_iptv_bd
+# Last Updated: 04:30:53 PM 29-11-2026 (BD Time)
+# All channel : 200+
+#=================================
 
 #EXTINF:-1 tvg-id="JAMUNA.TV.HD" tvg-logo="https://i.postimg.cc/3x4pW8tp/Jamuna-Tv.jpg" group-title="Xtream BDIX",JAMUNA TV HD
 http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=JAMUNA.TV.HD&sm=.m3u8
