@@ -1,21 +1,12 @@
 #EXTM3U
-#=================================
-# Developed by: Monirul Islam
-# Telegram: https://t.me/sm_iptv_bd
-# Last Updated: 04:30:53 PM 29-11-2026 (BD Time)
-# All channel : 100
-#=================================
-
 #EXTINF:-1 tvg-id="channel_i" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj76bAVhfW-J2VmSONvICe4SqpuzYix0z3SWR087bSdyEXNqin0DOdu-bVnqhIZeodgr829AZmb9u5z_h2oLgOpsDQzG8f42mbGs3zKXwmFK099mXyT4JRoUTquA3xm98xH3rzXRr4mygUA6FFPS3RgnKZwuu9jmAxtp44FzvIpkQLFhdLnln35IYeD-g/s600/Nur_20251107_155949_0000.png",Channel i
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_i&sm=.m3u8
-#EXTINF:-1 tvg-id="btv_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjI6EgpZP4CbZzHpyPReyMxdJmXk8nhd1V1YKQLidx7qWowEomPZB1QHbUYaW2Oz_1ymH_4FHGvRw6V4V9syjpRj4BqaKnnEtGfePx0Zj87JMZmWctbEuRZh8TmXltisOUZpRxFjTge87f7TdzsLKDzyDNK53oxcnxHhmXId9lEG3OsypbMZT4nrn5eg/s600/1000059119.png",BTV HD
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=btv_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="btv_news" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDNbhgx2CBgL8s_51UOzuqCqrXnIDjhRUHtj34b70B1Wv5pTdAMINje5rAooYnTSfGYrq2PMQDY5toCe0GRgPEp5dqsUtgJ2NObidEvZpvGeiplEXgRI099-cVMoexdXVB3E3MMesYp3_oxM3b_I1vSbEF-LKfl-B_WwQY2PfNQodSL_1uyOgt347XRA/s1080/1000010075.png",BTV News
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=btv_news&sm=.m3u8
+#EXTINF:-1 tvg-id="btv_chottogram" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidLOAmvdWLh79d_6x9I_3d8O754gHmTtyrpvK5yMPxr4F54rV2S-3LANS1BX4dvoQ1K1C7RZ8V8mgENMFLsPlR_czrknoFfVL79F9tRe4TKsPRk7ey_1GucmiE6b1Nws3XL9IPu3kqWj1qmtc1cR-XwSrRT1j08sH55orupxHxIZTJAk0NSP8e-EYajA/s1080/1000023430.png",BTV Chottogram
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=btv_chottogram&sm=.m3u8
 #EXTINF:-1 tvg-id="shangsad_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqn0upkLgumqivoUcn7pTheM5jYq4OnzKjSRfDOsvhS2TpGYRh7TtqEdRFlckSVhDT2bo266nEDLiuSta_dlx96V3M-0oKaX91ArZd1uaEaoe9KtYSbLTgDHcjnvuRX7h-9KH3bej2d9hZ8uRL5ReM7w7nyK15WjFM1rxKakbIbJFI1vSH6EBqV80EKw/s1080/1000021583.png",Shangsad TV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=shangsad_tv&sm=.m3u8
-#EXTINF:-1 tvg-id="ekushey_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYrEq_9uumgNixoiyKR3vfzdfOGVlXMpoZarlhhNl9fc5OyclIF1DP4-B_Ie-AD9xp7cCWlSEXe3G1j8VcfP5NAVA5rQMOrX3xQI5rthxW_5OHtr5L-v7vSI31DwNNymtKwpazr8pLzg4sf7oN-oBqELCgFSY2-7bxrkdRCOp4TFVnXWsf2DxIlvtMRA/s600/Nur_20251216_221822_0000.png",Ekushey TV
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ekushey_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="atn_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCpD50Y5QdA1pq_ztcPp-N_5DVvCyULsgii-HbYIXbA1ie_hH9cy5VE19O9mrYx9yHnfM9DYzQbWN-aQFRWbKtwVBSaihiurieudVcb5DnCx7rP2oEA_I6Lcnf3Gp4ntpw1vjR8Gl1dotnpL7j7GNmG5XcZvlomcCSekARMqlNC6mzYiTTV5SPjsRktQ/s600/Nur_20251216_221932_0000.png",ATN Bangla
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=atn_bangla&sm=.m3u8
 #EXTINF:-1 tvg-id="rtv_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTmqI-WYBgHUedgOLzZRDeDFWF0JnZkd00pgwRXisRt6dWZpFQ7OzZgaoV1f55dIdIujiSQYMoibU-R8ISC3sFbsTisFWlU7xcpaXRC-_GFD-fqQg0F_YeZ-k7z3e7-ZAhaIO-vTTcAGA4CdsDO8KJq-xH0LSV1osASMiMGyywqcOw8S_8Q9Dq2FWMfg/s600/Nur_20251226_221231_0000.png",RTV HD
@@ -28,16 +19,16 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=boishakhi_tv&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=eptv_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="banglavision" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifvqFI-fPWs7H8OLJyJKGL9lDkpiwzaTdFIZ0_dB_MFnkW9hpW9FfF1nF4T0TeodpKMXBJsfdP263c98Nep-FSqlGaEMnsjUIPbxUGrUWWU8vBrz1MgjBztGTBragrsUq7QkJpaj8fqINiPgjCaK2Y_YS_BRGNhrAZCnKMLLhWAC904h7ntIo5NUZTxw/s600/Nur_20251216_221646_0000.png",BanglaVision
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=banglavision&sm=.m3u8
-#EXTINF:-1 tvg-id="desh_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizCfmEfcTZJq6zQczC0SFDIfDV3T83shqCdCVeMUf0V1385auST8JMAmbeMw9rIoE7AKhcIEWBIjNevGdQ5BTHdWZd3rwcSl5Tb9MGCPPJpzOAdI5eta0Rz98ABPiQsMechlhWBgmsdHWOdahGns0avKE8kxPCJFiwfk4QXa9hb3OAOefutwlC5dvJ7w/s1080/1000057871.png",Desh TV
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=desh_tv&sm=.m3u8
+#EXTINF:-1 tvg-id="ekushey_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYrEq_9uumgNixoiyKR3vfzdfOGVlXMpoZarlhhNl9fc5OyclIF1DP4-B_Ie-AD9xp7cCWlSEXe3G1j8VcfP5NAVA5rQMOrX3xQI5rthxW_5OHtr5L-v7vSI31DwNNymtKwpazr8pLzg4sf7oN-oBqELCgFSY2-7bxrkdRCOp4TFVnXWsf2DxIlvtMRA/s600/Nur_20251216_221822_0000.png",Ekushey TV
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ekushey_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="mytv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFYRRVi-h-Em0yozT479Y2hX4JX8EWaogbhJeyvrcLYjY0nHvC0XqiTEYWqw-Il3UZ-vOXKoE_sLssGXMRvb2hIuIUeIsBXiPGPMNs8TcrkgNzvnXOpk8vYoy_LYvJ68E0CP8I85_E6ni2ujoDCMdKZbfHceJShgyexHgPSFAfA26-2-u-xt7Ni812yw/s600/Nur_20251227_140302_0000.png",MyTV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=mytv&sm=.m3u8
-#EXTINF:-1 tvg-id="ayna_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBhxAik9rvkpRV33kdDl-2drT2X3Y2cU_-lrjlMpmIxzBAGCN50afZnqx8vvxgmbaTVZmYITeOyTW1Fg_CAItfNfgRwsrTcxaB1pecb0Z74oky6LcgXFGIAOz8w8IijqMpMo4dUJ8aMsAF4A0x9Xwt57UCZYxhtEpRfOdqTzmfwVjICILOqg9QPbOFww/s1080/1000021053.png",Ayna TV
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ayna_tv&sm=.m3u8
+#EXTINF:-1 tvg-id="desh_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizCfmEfcTZJq6zQczC0SFDIfDV3T83shqCdCVeMUf0V1385auST8JMAmbeMw9rIoE7AKhcIEWBIjNevGdQ5BTHdWZd3rwcSl5Tb9MGCPPJpzOAdI5eta0Rz98ABPiQsMechlhWBgmsdHWOdahGns0avKE8kxPCJFiwfk4QXa9hb3OAOefutwlC5dvJ7w/s1080/1000057871.png",Desh TV
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=desh_tv&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_16" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGN4JrZ3Ur3BHiD2tQhsQq3WQ5DXpv7HATFyNDT6o-rSNwAZaeQieMBdfPoGPio5UPipGV2ZBb8rLmyYJe5vySfQjEmTE5MLc_6q8CKfXuzb4eRQREjPiyL5tkncb1Xt5pVMJa6t77CT98JvAFozg95IH_9qofXJ2s1ubKCbJ-_JsuRVb458aBztLImQ/s1080/1000015295.png",Channel 16
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_16&sm=.m3u8
 #EXTINF:-1 tvg-id="mohona_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggFMXGpcJgwX_MQ5UOJKKRLwCdt7V4V9M_gOImosoAFYmnYZG7laQd5YTQDtJ2demWl2m2kqXoweUs7JK9VQWnpOeLR0AkYsa-NEmtSra9CFPsruaNFYsJdVi-qCpKLWq6t5Dy8sCkTeVLfDXpEpv3SLAL8naUTU8HC1OEs5s1F7LmyqYoE6jQ0AxYtw/s600/Nur_20251222_160140_0000.png",Mohona TV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=mohona_tv&sm=.m3u8
-#EXTINF:-1 tvg-id="btv_chottogram" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidLOAmvdWLh79d_6x9I_3d8O754gHmTtyrpvK5yMPxr4F54rV2S-3LANS1BX4dvoQ1K1C7RZ8V8mgENMFLsPlR_czrknoFfVL79F9tRe4TKsPRk7ey_1GucmiE6b1Nws3XL9IPu3kqWj1qmtc1cR-XwSrRT1j08sH55orupxHxIZTJAk0NSP8e-EYajA/s1080/1000023430.png",BTV Chottogram
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=btv_chottogram&sm=.m3u8
 #EXTINF:-1 tvg-id="atn_nerws" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzTBiLRInm1MC68JMgfX85yddAJWRDLHGyGXyq-0nzbDTR85KmnG0DMGli8qdeKF8wsDCSFwdpMrjRsM7Qp9qmrOl5VhYM2GhV1sv0fcIXwo_LhgW8A2kGClrAhfcofaKWEu1bhRwFvjyv_PhoeAac-Jzq3tnFfCQtpzUkZX-Wc_4JsRviX9tk2oLAkA/s600/Nur_20251215_122334_0000.png",ATN  Nerws
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=atn_nerws&sm=.m3u8
 #EXTINF:-1 tvg-id="al_jazeera_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaBdbL7lCwCj-0NYvOvZtvJGm-yXMAhAYq4u99CmYcBJRJjhVU9SkS8IzwaWy1F1f7EUJqL_fXMWgxA4P9n09QVQrzV1jM5JtPVeNcGeMMA5_HVD4bBYQ97OZN7ijNWa700_po0PVIZEXaCgDDVnjSa6Mv9V33gHPPxLSDH1GNPrQ0AsnIufh3NBbM/s600/Nur_20251026_223118_0000.png",Al-Jazeera HD
@@ -84,8 +75,6 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=deshi_tv&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=asian_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="deepto_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEcUKZKXpZYe-67ozuLp6SuDBYF6JuQrzvT3IHSFvrBlIOgNvHCm9CHE5qqMWz9yoA4LOLL2knp13N8_SqVeOfGaUuQwJH02JjlYuLx4JBOzuLBGX2ezdoW2I3RSEFkJVyb-3OOlWe7WZ0I25-UtBfiKqVHZnsrZ1NC1J0ZEr1qODT2F7eWw74APyYRg/s600/Nur_20251216_221956_0000.png",Deepto TV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=deepto_tv&sm=.m3u8
-#EXTINF:-1 tvg-id="sami_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRGUhau78XmS9fx5E_Ko89Pgko6vk0wx-BwlAJohCC4wajSqsWfBvitsiUCdHbNqJPBqe1Ot1bn-gLNwgi1uThn4YLe9t9O3Fo2GTxqHSC0yIjUQQrpsNfKzwSDl9TNSTYJfa-E7Ih6C8ZN0SvPOKnZTvf1E1uq5DLN1olzSBEbw-VQbf5AQBLpuOkrg/s1080/1000106819.png",Sami TV
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=sami_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="channel_9_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis7bNgGkPt4lYYUWyXxyhtyfksNKHjXmT2mQxdJv1T9IHWajVUc2mnZfpwZcW94LBXF_vPFsAut498y8EzmdkDyUpfHJ2OVNjbz_CbvMF0hEMcGlqvjKLjun6YaZSBDKiBBE9gY1dVq1LjxORP8rVeFT1IvBOkc-uximA02WW6TvkarM4IAE8oCPgPiA/s600/Nur_20251222_155730_0000.png",Channel 9 HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_9_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="bangla_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHANSi1vWD_6Q1aWLZTV0gYgxU4lPHlo7q6cntCxRHfYDdFaqHFK5Q6mT1gCt8SKJx3FS7SISSnW-RoNA1kK7_BOAtfWLvUJ38gBYFWjwYnEEFI0ktwXSbkw-UTM0G5yOrBjYSMpFdYNCnQrrr28cWJI9Ywe4mdydYdM2_wtvTt84-I2yA9Z_J_q5ZMg/s600/Nur_20251222_160020_0000.png",Bangla TV
@@ -98,6 +87,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=duronto_tv&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=kidszone_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="nagorik_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjXLQm7blSttGVm_Q9ZXoE7XB7tE6TX2wKILCZWpqw5de3wflgoIu_To87h263NDXA9tb5Pxw82J2TpsXTbez3zvMgBbM3qHCHXAdNUUJDED_04regNQsQb30rLRy69VkyGATaPTcZSsKzfXMHaJcI8P2DGxm-x0E1j41WXTPknBmlea4-L7VPVA4sHA/s1080/1000010076.png",Nagorik TV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=nagorik_tv&sm=.m3u8
+#EXTINF:-1 tvg-id="ayna_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBhxAik9rvkpRV33kdDl-2drT2X3Y2cU_-lrjlMpmIxzBAGCN50afZnqx8vvxgmbaTVZmYITeOyTW1Fg_CAItfNfgRwsrTcxaB1pecb0Z74oky6LcgXFGIAOz8w8IijqMpMo4dUJ8aMsAF4A0x9Xwt57UCZYxhtEpRfOdqTzmfwVjICILOqg9QPbOFww/s1080/1000021053.png",Ayna TV
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ayna_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="maasranga_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj21FmD_BsfG_vRTU8hPCRjd8pQxNM9ancrA4VB9tbPSyomSx5DTM8k7kovIIQ_9FwbJTwOMeGRYBZlaDM6GMrXKzXwMOvjdQSUgTmuDx-Z0cuId-dxjpHz9yn9tjVR0kyOFp_oLI4hfU6KOomtAYIM2SphOnegwI7YGlvGLQ0sNA6V2qAGJHevjFEDqQ/s1080/1000023229.png",Maasranga TV
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=maasranga_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="ananda_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2RNLiL4qhYEVawGUat1HjjDb693C2K8hUpM7xLiuYciPmjwIQ5j7TIevtcnsHdjGBLIZZJbFTAc4nRoys3vyN-IeEiParo1SNH19m-1IbWG9RPRcW_VoPdSDNfNlFD4NWrKoONwxhgYJuLUzaTQ-LpDoQuqyOMx6meiH7QStygj_kx_Yrs17Dz62ccw/s600/Nur_20251216_221801_0000.png",Ananda TV
@@ -106,6 +97,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ananda_tv&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=matribhumi_tv_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="movie_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM0OLerbNE9IdBK5Um_6d-9cJQmGt58ZkIUdTH7vJCsABi8qGxiMNlzZnhWzlE4BcnKpt12tVyCKZ-J28mC__20CXWtmT7nO74OTVebgXDhPKo6k9W1wCj_QwrKBxhsVa_P1NjCzX4o0p-OoWkPyT5hl6wytPH3-cCTxvVWEFGJNzxeB-fwnZ0mJ7Lsw/s600/Nur_20251216_230545_0000.png",Movie  Bangla
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=movie_bangla&sm=.m3u8
+#EXTINF:-1 tvg-id="sami_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRGUhau78XmS9fx5E_Ko89Pgko6vk0wx-BwlAJohCC4wajSqsWfBvitsiUCdHbNqJPBqe1Ot1bn-gLNwgi1uThn4YLe9t9O3Fo2GTxqHSC0yIjUQQrpsNfKzwSDl9TNSTYJfa-E7Ih6C8ZN0SvPOKnZTvf1E1uq5DLN1olzSBEbw-VQbf5AQBLpuOkrg/s1080/1000106819.png",Sami TV
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=sami_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="g_series" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRVFdWp9xwlb_aBt92V8P8V52hyphenhyphen0Kn2Qz8ge4cbaijlKQdH86RXexTJrvskKsSVMrLbDaLsRwFSK7VdFzdYd9u2FhdHs6o3erPlx9NehopiqcH2tK9ApMNlavhZYLVx2WhpUhpm0efu4OxgVDTYTIZeBi59t5bK9kJHEKtfgoSzC2lNVABB2TMvbiB1w/s600/Nur_20251219_134007_0000.png",G-Series
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=g_series&sm=.m3u8
 #EXTINF:-1 tvg-id="salaam_channel" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-Jppf7_PHPUtCnOzsNDYJ2PoTeaCn0xiArOTPXnFLG73IT8_4BvctXTg2q4qGQzI5TqaUa0ypG8AlV6CIhFLL7HQpNvDCIVYTLNMG1_d-yCYHlWLWaQd3gAVIlPRyJQtDCwdhP8_7OyUi9EM1SWLOUOKJLvPrN3ANmQxbeRGs2l8ODRlazEOCfvs27g/s1080/1000108285.png",Salaam Channel
@@ -122,8 +115,6 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=islam_channel_bangla&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=islamic_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="peace_tv_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTZgotu5MDgwwbWdlMvdv_GHWbdwkAPappIssIxuHpJK3-lBT16WXTK-BX13JJwTDFVOfVfbaHA6V37KDfEeIrUgqSPJmHnaLYHGumQ7PATse0UtH8o9SMejBcOX-etVqqux9Znsz2Vv7PlMo31FdgdDYlV-MSRHxoBbZRBzBhIVWBsHN8-2_KFNQpGw/s600/Nur_20251216_221739_0000.png",Peace TV Bangla
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=peace_tv_bangla&sm=.m3u8
-#EXTINF:-1 tvg-id="iqra_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxOLOHgsy5Qp5kksSWrPwfsykIy-eXH8KYIdID3Q82bTTQ45PAJbT0QHlReNyoirB8XyTJKbj5EIJUGQfgx3ZKdzfqJTrW9i6QbF3ZVAHaSSPO1MeqLlhGcD5iw0pjKLwvWLp-Pw5GdM66V8Fc__Qlz3hkHWrXqO3fxsPge31OGIkhtQKGPWWw95Khzg/s600/Nur_20251216_230457_0000.png",Iqra Bangla
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=iqra_bangla&sm=.m3u8
 #EXTINF:-1 tvg-id="madani_ch_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpNE_V9uvoa-FL5POVbZgS8ja-iAqsAr3Wq2qdKl-dPBQ9q-rYjPwsZNqCYWFwIWOf3Mtlb3SaVMc0pSckEs_TofNcJc9u_ZRIhw9azWbg-9G7PTM49EGNnvnRLKpofbcUgxjuRpRIK1g1hEFU_f6P-gKZZ5hBuZWfmakqyXWQ1_MsgI_5LmKofTeyzw/s600/Nur_20251226_221620_0000.png",Madani Ch. Bangla
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=madani_ch_bangla&sm=.m3u8
 #EXTINF:-1 tvg-id="peace_tv" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZHm8MZpsQ_tONDYCnpR2r4jDctpjhfMAAAdZ4_X661ljgo9t7zzE4oZrup_hN2WnN-clZqQPy7bFK0Rh3yHT376J1ZDn7l3jLw65nJ8wo7dr4mjH9Povbddl5Lyuea_yvy89waVOVuRvbc0K3JnRpqC7JJ4j9D3MUfJJZWvBdKz2VSlO9-Qiyt0IN/s600/Nur_20251026_225144_0000.png",Peace TV
@@ -150,6 +141,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=aakash_aath&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=dhoom_bangla&sm=.m3u8
 #EXTINF:-1 tvg-id="zee_bangla_sonar_in" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR9ViF2fhAJCjtYKxOw379wq6GWOBhsGllUGF5KX0d5CNXSXywf8UbvB2SzgSyE9Ktw36rWtCrqLrdeYmG2SF_lONpuCMNqh0QsxyFEyeEOvrYISSQHIF612yb00-7dcILywJwJP4h0jQvWMQvCbtRYIRrQFmDCEQ9Sr3A5z1z-tT4gc75mQ41H_-baA/s1080/1000063971.png",Zee Bangla Sonar In.
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=zee_bangla_sonar_in&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_ban_cinema" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhl1ni21-_stbSdKAJb-ep7r3_l3oATBuln-eUG-0oV_uQ9uOvol93Yaon_oc9XaWpl8O9IrMvNCSXjt_x4dlkpvpDVNKoaUEIV2ncGIRRkH3hr4qsmMx58Hkc2aAFZa5dhyphenhyphen94opqcYMtIdIDbjEWclnCbx5oskiinMTLe8jPTuiridd0F752n8yGkRQQ/s1080/1000060075.png",Colors Ban. Cinema
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=colors_ban_cinema&sm=.m3u8
 #EXTINF:-1 tvg-id="zee_bangla_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqlXcvJS_2rdX5ysCCXxJCLRqyR8KIzvy0on9JviGZgiK8ClBqO8Vn_gmA6FwMcr33dGW_b2DRfqs2lUi9uihfbHGa5rZ1yoF9XD_9nbX8271MCybMNSmPeXgbRfVOvepmHm3ku0b8KefpQsCRQW-qSwwC61DpCQbNklzfYoZ-Q9CR2CoOxDvpEbYV/s1080/1000098561.png",Zee Bangla HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=zee_bangla_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="star_jalsha" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPZdDXbsGeDOGhPC-Og7bXRrJxsbaFnZ1IEVB7-bPsJtpvNE9IhcMv0Q5OnUq5GCK9UqE7mzMCZinQaN1NSjk2wqKQFs_dreX5yGnDiXNju5yYT_9BDLC3dThhXRIfKk5XQGNc4oi6qWO3fvw5-9dqydLf6pvyHsq5cske3F1FKKih75cCUk20OKVymg/s600/Nur_20251216_222101_0000.png",Star Jalsha
@@ -160,6 +153,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=sangeet_bangla&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=jalsha_movies&sm=.m3u8
 #EXTINF:-1 tvg-id="enter10_bangla" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLCSvEmAvqf0bXOPUrlifqT-jejbZcRnqHlfPvhBTvYGxMy1mbIr527uZz5qKJyMcDt8RyH8z_3zrNNcS80bs_IDGl2SvsxQfaKVjk7L55blRjuI5z-koVFxYccyYpU1ZnHDH9dmAASP227AADBF9RrnzXyL1C83gOmExVccG-xBnqIzaOwokZTuKGhw/s1080/1000021570.png",Enter10 Bangla
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=enter10_bangla&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_bangla_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDmdOa-FrjsbmHkj3fe8cdJs7wCr8LqP44W8eCN4dB9tg-khIKtKCqyodP9MZtLtOKPRVYRHTy268xxlfWub0v5GqHWtG0wBAbfkF_uBu4vICj0EgBz3B6SQnasWV9LOi_ye4_FqTWCspD09E3Rlcwm6jESgLacRCxkb-aIorG9dZyD74alcdIxpSzYQ/s600/Nur_20251219_135028_0000.png",Colors Bangla HD
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=colors_bangla_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="colors_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggcr0pQ891maJjQZAlBYjJ6KJ3XxTyhNjswigJPlnmJzMwL6OqwzmeXMdVWfMglEt8DhII-__7IR4ehBa-CK1zqDYNuW2ySyo1X-WyYFcPJQFICIXF6x9iW0RCtSh7ghvujD1fF4J6FmTwNkF0jActu9TTPHoyd4a5ngoXYh8WjXm3dPQnOSLDD_g_sA/s1080/1000061659.png",Colors HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=colors_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="colors_rishtey" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgYhiDYAwBevDJmPwaxJS5wedJv3MuzsPBVOVw35liTq1O67k4SbgHD8hCcbF-JKqiUF5y6z2_5Cb0snmXNARDMKNP25vb2ZcksXU3tP4G8bTWBgdnWoTbmHx3wMJ40uIj2GlBanqVhl74JP2fwZzUX5xA8UbV7vtT2UDBW6AeNbY4XGVXUwQpS0dQ/s1080/1000098461.png",Colors Rishtey
@@ -168,10 +163,10 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=colors_rishtey&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=zee_tv&sm=.m3u8
 #EXTINF:-1 tvg-id="and_tv_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieDpf5PLJfEjQliHyXOetJKGR5Q-gxacm3y45lCxJe4mr50YG_OdwmItER0TLDfIGbqvhg0FVPtdu3LZEoNIhMQezE9VAijrEByUv2t7lxlwwYJHXHyVY_BAkhB0LHlkhi31iLKIyu-yPgB24sBHqtbjFn-NsWuMoD_Qg1Qp3fti7A3AaCJ_hdWiU-5A/s1080/1000059778.png",And TV HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=and_tv_hd&sm=.m3u8
-#EXTINF:-1 tvg-id="star_bharat" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiekjTkczDCVImIuMx_S6TUKHXNlaB6XafFnAWvoZI9W7o6c4XN-9s7MJ5GgFpbpLNthoROZEB9HJj9KlIRq11rUpLDySHS5JiQYm2TrUUmX0CUrrmsTUezdK_2PZKhhkuyke9uF1Yulb5XddUoLK4M_xzbiOJXiWSOfmqXhtEgQqRpCQzLxnO1aIe2/s1080/1000099911.png",Star Bharat
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=star_bharat&sm=.m3u8
 #EXTINF:-1 tvg-id="star_plus" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilwqskBGe2fTWJKVAbyTt7UXMUV2lLdSX4cbAP6hD9_KX46uuPgicQN1znONcMYtgPkyxtVNRm9uHaeElMZIGOvV7TkkOiPWcGurTVu803W3V0BlQQIMtRiabDBevG1rWJW5ihSkLBkXZef75BZd956AUzFnzTQaVHW_bktBjCPv1rcjknsfIAjJGa_A/s600/Nur_20251219_134111_0000.png",Star Plus
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=star_plus&sm=.m3u8
+#EXTINF:-1 tvg-id="star_bharat" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiekjTkczDCVImIuMx_S6TUKHXNlaB6XafFnAWvoZI9W7o6c4XN-9s7MJ5GgFpbpLNthoROZEB9HJj9KlIRq11rUpLDySHS5JiQYm2TrUUmX0CUrrmsTUezdK_2PZKhhkuyke9uF1Yulb5XddUoLK4M_xzbiOJXiWSOfmqXhtEgQqRpCQzLxnO1aIe2/s1080/1000099911.png",Star Bharat
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=star_bharat&sm=.m3u8
 #EXTINF:-1 tvg-id="epic_crimes" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibdvzLmgCJdmAjweswGBfF_xbdKe_3rHriIDLbWY9wLpxbc4c4KbXknncEEFwnnBMmux89lQ_G6UVN-IPiapkOOVHt05fxYnTQVJUfBeUv9w3TkWNOW9OCF7NmTLjwJYAcOftpCQ5yHe2dJc665Ns533ZZfeBNgFSMPb_io6fK727Sc5OXUCYSEbO6/s1080/1000098573.png",Epic Crimes
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=epic_crimes&sm=.m3u8
 #EXTINF:-1 tvg-id="shemaroo_umang" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUmwnpdHnhlF9aGFG6sR5f4RqfPvYAbYTU9miIZsEamx_la-OojM2m8vmo4KEMj2vboDEYjfpPZlyiq_gYE4FnlaXTWCrMuKFxL0bBhaxpYt28lNUCQnjEyX4fbfmCFnA26Ia7KqbSP5ApNsDqW_Vx2NgfufiU4LN_OMvwccyDOjf4hiBlUXDe-gnf/s1080/1000098564.png",Shemaroo Umang
@@ -184,6 +179,8 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=goldmines&sm=.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=and_pictures&sm=.m3u8
 #EXTINF:-1 tvg-id="zee_cinema" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipgiEsVAncaABQ6MUnN2f-sn6va0IlECk3NpApG4FRmH131z1cbsheYsYhdltV_CAd3_1s72vk-i0Jqgus0MsvlG3RKuGH1ZkZW69WMoapm7yqiIoJF7R1NAb9XgVmCh5jw-wDoZyNqG24kXGyE7M35AVK66Kp1G5Q55XG3Hu8eu4ul4szY2JO7Cj7dw/s1080/1000066223.png",Zee Cinema
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=zee_cinema&sm=.m3u8
+#EXTINF:-1 tvg-id="star_gold" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMaD6fRu68cu-QUIEoHjhuwLHb5vwlVhy4opRyzgO1jF_4DGFvWtiVxr4PRuGSOSy3COlclkZyzf6pAyg3kBhv7gc3tI6__6doWGBbENVxdhv3O67drH4klSx2dxRJ8oms_9zxNcUpiMG__zsnJoTAqAw7ncvgTbqShhewMyvGAoxiYfQ4BwvqLboSDw/s1080/1000009647.png",Star Gold
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=star_gold&sm=.m3u8
 #EXTINF:-1 tvg-id="colors_cineplex_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTUfUOb0JURr2sR8aIFquATeQ6krMWpj6O12yJa_j6Hh7TZ_uEf85JbXimVmAy3sFGhxaSLy6bO2KvLxKTkApSOcmNEDNBjiMKvZa_xBXQXpAxccCQAkTTa4RBsgza4SljsLENgELFVScSlxaWlxYoKfs5ed5HEChWG5biR1EBwFIWGE0cNLB0qJhrzg/s1080/1000098991.png",Colors Cineplex HD
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=colors_cineplex_hd&sm=.m3u8
 #EXTINF:-1 tvg-id="sony_max_hd" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjACkZ-jSmP_EqAVr4EqASjmlPncBix7pjBwDikbaX5M-wuIhDh9DapNfavVElTYU4o6ku_JUK5w7YTTCTxLWfh4o_0YY7vYbsfkGGqJXq2eqBQeg8qblY13JWdEdIjYBx5WgblVlGkCoKPzTxitk4_gY7_mcOp9oyCEuZs_P-njY2sTks1KN4wyi3cHA/s1080/1000066221.png",Sony Max HD
