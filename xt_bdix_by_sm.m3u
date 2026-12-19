@@ -1,6 +1,4 @@
 #EXTM3U
-
-#EXTM3U
 #=================================
 # Developed by: Monirul Islam
 # Telegram: https://t.me/sm_iptv_bd
@@ -8,639 +6,716 @@
 # All channel : 200+
 #=================================
 
-#EXTINF:-1 tvg-id="JAMUNA.TV.HD" tvg-logo="https://i.postimg.cc/3x4pW8tp/Jamuna-Tv.jpg" group-title="Xtream BDIX",JAMUNA TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=JAMUNA.TV.HD&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SOMOY.TV.HD" tvg-logo="https://i.postimg.cc/JzfXkfgw/Somoy-TV.jpg" group-title="Xtream BDIX",SOMOY TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SOMOY.TV.HD&sm=.m3u8
+#EXTM3U
 
-#EXTINF:-1 tvg-id="INDEPENDENT" tvg-logo="https://i.postimg.cc/pX1z2hJk/Independent-TV.jpg" group-title="Xtream BDIX",INDEPENDENT
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=INDEPENDENT&sm=.m3u8
+#EXTINF:-1 tvg-id="jamuna_tv" tvg-logo="https://i.postimg.cc/3x4pW8tp/Jamuna-Tv.jpg" group-title="Xtream BDIX",JAMUNA TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=jamuna_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="EKATTOR.TV.HD" tvg-logo="https://i.postimg.cc/jdjy0QNk/711664823117.jpg" group-title="Xtream BDIX",EKATTOR TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=EKATTOR.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="jamuna_tv_hd" tvg-logo="https://i.postimg.cc/3x4pW8tp/Jamuna-Tv.jpg" group-title="Xtream BDIX",JAMUNA TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=jamuna_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL.24.HD" tvg-logo="https://i.postimg.cc/GhSGc8xr/Channel-24.jpg" group-title="Xtream BDIX",CHANNEL 24 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.24.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="somoy_tv_hd" tvg-logo="https://i.postimg.cc/JzfXkfgw/Somoy-TV.jpg" group-title="Xtream BDIX",SOMOY TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=somoy_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ATN.NEWS.HD" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="Xtream BDIX",ATN NEWS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ATN.NEWS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="independent" tvg-logo="https://i.postimg.cc/pX1z2hJk/Independent-TV.jpg" group-title="Xtream BDIX",INDEPENDENT
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NEWS.24.HD" tvg-logo="https://i.postimg.cc/Gm8Y9LXV/News-24.png" group-title="Xtream BDIX",NEWS 24 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NEWS.24.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="ekattor_tv_hd" tvg-logo="https://i.postimg.cc/jdjy0QNk/711664823117.jpg" group-title="Xtream BDIX",EKATTOR TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekattor_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DBC.NEWS.HD" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="Xtream BDIX",DBC NEWS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DBC.NEWS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_24_hd" tvg-logo="https://i.postimg.cc/GhSGc8xr/Channel-24.jpg" group-title="Xtream BDIX",CHANNEL 24 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_24_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.NEWS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi-UvYpGwLuiPpsU5mgjTyQcyCX3R5kuS4KVRUgMBQ&s=10" group-title="Xtream BDIX",STAR NEWS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.NEWS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="atn_news_hd" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="Xtream BDIX",ATN NEWS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_news_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BTV.NEWS" tvg-logo="http://dvltv.cc:80/images/hzBbmMrmtIEGXqMnUe7kymzku8QrBronz_mr_APICjcZ_e_c96EVbZsK2Q2Ymq73.png" group-title="Xtream BDIX",BTV NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="news_24_hd" tvg-logo="https://i.postimg.cc/Gm8Y9LXV/News-24.png" group-title="Xtream BDIX",NEWS 24 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_24_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ATN.BANGLA.HD" tvg-logo="https://i.postimg.cc/kX5W3FKd/ATN-Bangla.png" group-title="Xtream BDIX",ATN BANGLA HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ATN.BANGLA.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="dbc_news_hd" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="Xtream BDIX",DBC NEWS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dbc_news_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL.I.HD" tvg-logo="https://i.postimg.cc/4NFVJ7Qs/Channel-i.jpg" group-title="Xtream BDIX",CHANNEL I HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.I.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_news_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi-UvYpGwLuiPpsU5mgjTyQcyCX3R5kuS4KVRUgMBQ&s=10" group-title="Xtream BDIX",STAR NEWS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_news_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="EKUSHEY.TV.HD" tvg-logo="https://i.postimg.cc/fTgmwtfx/Ekushe-TV.png" group-title="Xtream BDIX",EKUSHEY TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=EKUSHEY.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="btv_news" tvg-logo="http://dvltv.cc:80/images/hzBbmMrmtIEGXqMnUe7kymzku8QrBronz_mr_APICjcZ_e_c96EVbZsK2Q2Ymq73.png" group-title="Xtream BDIX",BTV NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=btv_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NTV.HD" tvg-logo="https://i.postimg.cc/fRtXkz8P/Ntv.jpg" group-title="Xtream BDIX",NTV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NTV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="atn_bangla_hd" tvg-logo="https://i.postimg.cc/kX5W3FKd/ATN-Bangla.png" group-title="Xtream BDIX",ATN BANGLA HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_bangla_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="RTV.HD" tvg-logo="https://i.postimg.cc/P5pZNX6H/Rtv.jpg" group-title="Xtream BDIX",RTV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=RTV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_i_hd" tvg-logo="https://i.postimg.cc/4NFVJ7Qs/Channel-i.jpg" group-title="Xtream BDIX",CHANNEL I HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_i_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BOISHAKHAI.TV.HD" tvg-logo="https://i.postimg.cc/ZKq6tFpR/Boishakhi.jpg" group-title="Xtream BDIX",BOISHAKHAI TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BOISHAKHAI.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="ekushey_tv_hd" tvg-logo="https://i.postimg.cc/fTgmwtfx/Ekushe-TV.png" group-title="Xtream BDIX",EKUSHEY TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekushey_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLA.VISION.HD" tvg-logo="https://i.postimg.cc/CLKbTHk0/Banglavision.png" group-title="Xtream BDIX",BANGLA VISION HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLA.VISION.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="ntv_hd" tvg-logo="https://i.postimg.cc/fRtXkz8P/Ntv.jpg" group-title="Xtream BDIX",NTV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ntv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MY.TV.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqlr6wiKoQnLBtqz7muGnQ6ipFuu_csiXn12UBgiA_An_Zt9OM6MXpHW0&s=10" group-title="Xtream BDIX",MY TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MY.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="rtv_hd" tvg-logo="https://i.postimg.cc/P5pZNX6H/Rtv.jpg" group-title="Xtream BDIX",RTV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=rtv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MOHONA.TV.HD" tvg-logo="https://i.postimg.cc/P5pZNXSy/Mohona-TV.jpg" group-title="Xtream BDIX",MOHONA TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MOHONA.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="boishakhai_tv_hd" tvg-logo="https://i.postimg.cc/ZKq6tFpR/Boishakhi.jpg" group-title="Xtream BDIX",BOISHAKHAI TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=boishakhai_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MAASRANGA.TV.HD" tvg-logo="https://i.postimg.cc/XYGFXjsK/MAASRANGA-TV-HD.jpg" group-title="Xtream BDIX",MAASRANGA TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MAASRANGA.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_vision_hd" tvg-logo="https://i.postimg.cc/CLKbTHk0/Banglavision.png" group-title="Xtream BDIX",BANGLA VISION HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_vision_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL.9.HD" tvg-logo="https://i.postimg.cc/jdjy0QPD/Channel-9.jpg" group-title="Xtream BDIX",CHANNEL 9 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.9.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="my_tv_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqlr6wiKoQnLBtqz7muGnQ6ipFuu_csiXn12UBgiA_An_Zt9OM6MXpHW0&s=10" group-title="Xtream BDIX",MY TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=my_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GAZI.TV.HD" tvg-logo="https://i.postimg.cc/rFYx80NJ/Gazi-TV.jpg" group-title="Xtream BDIX",GAZI TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GAZI.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="mohona_tv_hd" tvg-logo="https://i.postimg.cc/P5pZNXSy/Mohona-TV.jpg" group-title="Xtream BDIX",MOHONA TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=mohona_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ASIAN.TV.HD" tvg-logo="https://i.postimg.cc/yYN04Xcq/Asian-TV.png" group-title="Xtream BDIX",ASIAN TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ASIAN.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="maasranga_tv_hd" tvg-logo="https://i.postimg.cc/XYGFXjsK/MAASRANGA-TV-HD.jpg" group-title="Xtream BDIX",MAASRANGA TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=maasranga_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DESH.TV.HD" tvg-logo="https://media.licdn.com/dms/image/v2/D4E0BAQE23s4aBeHpDA/company-logo_200_200/B4EZVlKBRBG0AI-/0/1741158881326/desh_television_logo?e=2147483647&v=beta&t=bEqlmrhDYOY9Z3IKZblLKYsylWLjJPkpYc0V9yEwRcc" group-title="Xtream BDIX",DESH TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DESH.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_9_hd" tvg-logo="https://i.postimg.cc/jdjy0QPD/Channel-9.jpg" group-title="Xtream BDIX",CHANNEL 9 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_9_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SATV.HD" tvg-logo="https://i.postimg.cc/y8MRZMGb/SA-TV.jpg" group-title="Xtream BDIX",SATV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SATV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="gazi_tv_hd" tvg-logo="https://i.postimg.cc/rFYx80NJ/Gazi-TV.jpg" group-title="Xtream BDIX",GAZI TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=gazi_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BIJOY.TV.HD" tvg-logo="https://i.postimg.cc/Prq1szYq/Bijoy-TV.jpg" group-title="Xtream BDIX",BIJOY TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BIJOY.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="asian_tv_hd" tvg-logo="https://i.postimg.cc/yYN04Xcq/Asian-TV.png" group-title="Xtream BDIX",ASIAN TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=asian_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DEEPTO.TV.HD" tvg-logo="https://i.postimg.cc/yYrcVgyx/Deepto-TV.jpg" group-title="Xtream BDIX",DEEPTO TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DEEPTO.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="desh_tv_hd" tvg-logo="https://media.licdn.com/dms/image/v2/D4E0BAQE23s4aBeHpDA/company-logo_200_200/B4EZVlKBRBG0AI-/0/1741158881326/desh_television_logo?e=2147483647&v=beta&t=bEqlmrhDYOY9Z3IKZblLKYsylWLjJPkpYc0V9yEwRcc" group-title="Xtream BDIX",DESH TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=desh_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NAGORIK.TV.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSNnSPSiG5BFmIcfd0N07XEv24RBcREAJx0xPsv1ItlA&s" group-title="Xtream BDIX",NAGORIK TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NAGORIK.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="satv_hd" tvg-logo="https://i.postimg.cc/y8MRZMGb/SA-TV.jpg" group-title="Xtream BDIX",SATV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=satv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DURONTO.TV.HD" tvg-logo="https://i.postimg.cc/zXPKJbFW/Duronto-TV.jpg" group-title="Xtream BDIX",DURONTO TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DURONTO.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bijoy_tv_hd" tvg-logo="https://i.postimg.cc/Prq1szYq/Bijoy-TV.jpg" group-title="Xtream BDIX",BIJOY TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bijoy_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ANANDA.TV" tvg-logo="https://i.postimg.cc/YqSQKfgZ/Ananda-TV.jpg" group-title="Xtream BDIX",ANANDA TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ANANDA.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="deepto_tv_hd" tvg-logo="https://i.postimg.cc/yYrcVgyx/Deepto-TV.jpg" group-title="Xtream BDIX",DEEPTO TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=deepto_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NEXUS.TV.HD" tvg-logo="https://i.postimg.cc/zGbW3zxM/Nexus-TV.jpg" group-title="Xtream BDIX",NEXUS TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NEXUS.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="nagorik_tv_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSNnSPSiG5BFmIcfd0N07XEv24RBcREAJx0xPsv1ItlA&s" group-title="Xtream BDIX",NAGORIK TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nagorik_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="EKHON.TV.HD" tvg-logo="https://i.postimg.cc/8PnM1JmM/Ekhon-TV.png" group-title="Xtream BDIX",EKHON TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=EKHON.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="duronto_tv_hd" tvg-logo="https://i.postimg.cc/zXPKJbFW/Duronto-TV.jpg" group-title="Xtream BDIX",DURONTO TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=duronto_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GLOBAL.TV.HD" tvg-logo="https://i.postimg.cc/15Yw9nrB/Global-TV.png" group-title="Xtream BDIX",GLOBAL TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GLOBAL.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="ananda_tv" tvg-logo="https://i.postimg.cc/YqSQKfgZ/Ananda-TV.jpg" group-title="Xtream BDIX",ANANDA TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ananda_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MOVIE.BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVokIG8sVXy1NjqQCn_LoUGhMVP8gK6YFOM0gGCngts9zjP3ttJ-hWeYgA&s=10" group-title="Xtream BDIX",MOVIE BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MOVIE.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="nexus_tv_hd" tvg-logo="https://i.postimg.cc/zGbW3zxM/Nexus-TV.jpg" group-title="Xtream BDIX",NEXUS TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nexus_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLA.TV.HD" tvg-logo="https://i.postimg.cc/kX5W3FKP/Bangla-TV.jpg" group-title="Xtream BDIX",BANGLA TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLA.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="ekhon_tv_hd" tvg-logo="https://i.postimg.cc/8PnM1JmM/Ekhon-TV.png" group-title="Xtream BDIX",EKHON TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekhon_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.JALSHA" tvg-logo="https://i.postimg.cc/MpCBQC4B/Star-Jalsha.jpg" group-title="Xtream BDIX",STAR JALSHA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.JALSHA&sm=.m3u8
+#EXTINF:-1 tvg-id="global_tv_hd" tvg-logo="https://i.postimg.cc/15Yw9nrB/Global-TV.png" group-title="Xtream BDIX",GLOBAL TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=global_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="JALSHA.MOVIES.SD" tvg-logo="https://i.postimg.cc/zXPKJbF0/Jalsha-Movies.jpg" group-title="Xtream BDIX",JALSHA MOVIES SD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=JALSHA.MOVIES.SD&sm=.m3u8
+#EXTINF:-1 tvg-id="movie_bangla" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVokIG8sVXy1NjqQCn_LoUGhMVP8gK6YFOM0gGCngts9zjP3ttJ-hWeYgA&s=10" group-title="Xtream BDIX",MOVIE BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=movie_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.BANGLA" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="Xtream BDIX",ZEE BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_tv_hd" tvg-logo="https://i.postimg.cc/kX5W3FKP/Bangla-TV.jpg" group-title="Xtream BDIX",BANGLA TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.BANGLA.HD" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="Xtream BDIX",ZEE BANGLA HD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.BANGLA.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_jalsha" tvg-logo="https://i.postimg.cc/MpCBQC4B/Star-Jalsha.jpg" group-title="Xtream BDIX",STAR JALSHA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_jalsha&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.BANGLA.SONAR" tvg-logo="https://s3.aynaott.com/storage/1f25888b68626ed736acf35824905916" group-title="Xtream BDIX",ZEE BANGLA SONAR
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.BANGLA.SONAR&sm=.m3u8
+#EXTINF:-1 tvg-id="jalsha_movies_sd" tvg-logo="https://i.postimg.cc/zXPKJbF0/Jalsha-Movies.jpg" group-title="Xtream BDIX",JALSHA MOVIES SD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=jalsha_movies_sd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.BANGLA.HD" tvg-logo="https://i.postimg.cc/vHSfQgtm/Colors-Bangla.jpg" group-title="Xtream BDIX",COLORS BANGLA HD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.BANGLA.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_bangla" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="Xtream BDIX",ZEE BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.BANGLA.CINEMA" tvg-logo="https://i.postimg.cc/ncwBHjGF/Color-Bangla-Cinema.jpg" group-title="Xtream BDIX",COLORS BANGLA CINEMA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.BANGLA.CINEMA&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_bangla_hd" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="Xtream BDIX",ZEE BANGLA HD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_bangla_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.ENTER.10.BANGLA" tvg-logo="https://i.postimg.cc/HsPXpc99/Enter-10-Bangla.png" group-title="Xtream BDIX",IN: ENTER 10 BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.ENTER.10.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_bangla_sonar" tvg-logo="https://s3.aynaott.com/storage/1f25888b68626ed736acf35824905916" group-title="Xtream BDIX",ZEE BANGLA SONAR
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_bangla_sonar&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.AATH" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="Xtream BDIX",SONY AATH*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.AATH&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_bangla_hd" tvg-logo="https://i.postimg.cc/vHSfQgtm/Colors-Bangla.jpg" group-title="Xtream BDIX",COLORS BANGLA HD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_bangla_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="RUPOSHI.BANGLA" tvg-logo="https://i.postimg.cc/RZktHkYj/Ruposhi-bangla.png" group-title="Xtream BDIX",RUPOSHI BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=RUPOSHI.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_bangla_cinema" tvg-logo="https://i.postimg.cc/ncwBHjGF/Color-Bangla-Cinema.jpg" group-title="Xtream BDIX",COLORS BANGLA CINEMA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_bangla_cinema&sm=.m3u8
 
-#EXTINF:-1 tvg-id="AAKASH.AATH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlujCvoavxKjesmkkoiYHvTRs-0skEzrrXcsplbI3_KlV4ES7WBXIBzYY&s=10" group-title="Xtream BDIX",AAKASH AATH
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AAKASH.AATH&sm=.m3u8
+#EXTINF:-1 tvg-id="in_enter_10_bangla" tvg-logo="https://i.postimg.cc/HsPXpc99/Enter-10-Bangla.png" group-title="Xtream BDIX",IN: ENTER 10 BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_enter_10_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SANGEET.BANGLA" tvg-logo="https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",SANGEET BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SANGEET.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_aath" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="Xtream BDIX",SONY AATH*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_aath&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DD.BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCGce1AcFJOJjRlkAQ_xHcDjP3DR5zkqfOEODy_3sCxZCZ-s5rIdKjQK7j&s=10" group-title="Xtream BDIX",DD BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DD.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="ruposhi_bangla" tvg-logo="https://i.postimg.cc/RZktHkYj/Ruposhi-bangla.png" group-title="Xtream BDIX",RUPOSHI BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ruposhi_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLA.PLUS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshDlozqT2hxQaCWgBf6Fv4aXNjPXKrp9YeA&s" group-title="Xtream BDIX",BANGLA PLUS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLA.PLUS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="aakash_aath" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlujCvoavxKjesmkkoiYHvTRs-0skEzrrXcsplbI3_KlV4ES7WBXIBzYY&s=10" group-title="Xtream BDIX",AAKASH AATH
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=aakash_aath&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NEWS.18.BANGLA" tvg-logo="https://i.ytimg.com/vi/802Sj7cqfls/sddefault.jpg" group-title="Xtream BDIX",NEWS 18 BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NEWS.18.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="sangeet_bangla" tvg-logo="https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",SANGEET BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sangeet_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ABP.ANANDA" tvg-logo="https://feeds.abplive.com/onecms/images/uploaded-images/2024/01/03/a7a105a5aea78d7f063886a48d22045f1704284190505616_original.jpeg" group-title="Xtream BDIX",ABP ANANDA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ABP.ANANDA&sm=.m3u8
+#EXTINF:-1 tvg-id="dd_bangla" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCGce1AcFJOJjRlkAQ_xHcDjP3DR5zkqfOEODy_3sCxZCZ-s5rIdKjQK7j&s=10" group-title="Xtream BDIX",DD BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dd_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="R.PLUS.NEWS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqtnqPJ3ELtDpyyNJCWYyOz--NgOs7kQADM5g7XW44v7N9oyXPGQXraY&s=10" group-title="Xtream BDIX",R PLUS News
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=R.PLUS.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_plus_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshDlozqT2hxQaCWgBf6Fv4aXNjPXKrp9YeA&s" group-title="Xtream BDIX",BANGLA PLUS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_plus_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TV.9.BANGLA" tvg-logo="https://yt3.googleusercontent.com/d8QNkJ7Jby9hVSTm67-E4nfbI-7CTgP262NPVGfYpoTZaxLw7uAOPxs5dJtARjEFQijsRsuiFQ=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",TV 9 BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TV.9.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="news_18_bangla" tvg-logo="https://i.ytimg.com/vi/802Sj7cqfls/sddefault.jpg" group-title="Xtream BDIX",NEWS 18 BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_18_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLA.JAGO" tvg-logo="https://yt3.googleusercontent.com/Fyw6UxdtJLxV-q-_ejEaE5MTXZXc4G_tOHcljLpam5em13cpJ_jdh9TAMa5bwcRwWO5DaJI8zg=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",BANGLA JAGO
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLA.JAGO&sm=.m3u8
+#EXTINF:-1 tvg-id="abp_ananda" tvg-logo="https://feeds.abplive.com/onecms/images/uploaded-images/2024/01/03/a7a105a5aea78d7f063886a48d22045f1704284190505616_original.jpeg" group-title="Xtream BDIX",ABP ANANDA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=abp_ananda&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.24.GHANTA" tvg-logo="https://yt3.googleusercontent.com/ou3JhDnH8ChdzRKooH5hGjTRGKpr9dGhi7lv7QW2zgmrnme0HbPKc8qI3yu8ZdI6NZna-CdJFw=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",ZEE 24 GHANTA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.24.GHANTA&sm=.m3u8
+#EXTINF:-1 tvg-id="r_plus_news" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEqtnqPJ3ELtDpyyNJCWYyOz--NgOs7kQADM5g7XW44v7N9oyXPGQXraY&s=10" group-title="Xtream BDIX",R PLUS News
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=r_plus_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.HINDI.STAR.SPORTS.1.HD" tvg-logo="https://i.postimg.cc/9fy7tx54/Star-sports-1-Hindi.png" group-title="Xtream BDIX",IN: -HINDI- STAR SPORTS 1 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.HINDI.STAR.SPORTS.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="tv_9_bangla" tvg-logo="https://yt3.googleusercontent.com/d8QNkJ7Jby9hVSTm67-E4nfbI-7CTgP262NPVGfYpoTZaxLw7uAOPxs5dJtARjEFQijsRsuiFQ=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",TV 9 BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tv_9_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.STAR.SPORTS.1.HD" tvg-logo="https://i.postimg.cc/R0Zcd2KY/Star-Sports-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 1  HD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_jago" tvg-logo="https://yt3.googleusercontent.com/Fyw6UxdtJLxV-q-_ejEaE5MTXZXc4G_tOHcljLpam5em13cpJ_jdh9TAMa5bwcRwWO5DaJI8zg=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",BANGLA JAGO
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_jago&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.STAR.SPORTS.SELECT.1.HD" tvg-logo="https://i.postimg.cc/cJLQhPwV/Star-Sports-Select-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS SELECT 1 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.SELECT.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_24_ghanta" tvg-logo="https://yt3.googleusercontent.com/ou3JhDnH8ChdzRKooH5hGjTRGKpr9dGhi7lv7QW2zgmrnme0HbPKc8qI3yu8ZdI6NZna-CdJFw=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",ZEE 24 GHANTA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_24_ghanta&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.STAR.SPORTS.3" tvg-logo="https://i.postimg.cc/7LS2MB8J/Star-Sports-3.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 3
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.STAR.SPORTS.3&sm=.m3u8
+#EXTINF:-1 tvg-id="in_hindi_star_sports_1_hd" tvg-logo="https://i.postimg.cc/9fy7tx54/Star-sports-1-Hindi.png" group-title="Xtream BDIX",IN: -HINDI- STAR SPORTS 1 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_hindi_star_sports_1_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BD.T.SPORTS" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BD.T.SPORTS&sm=.m3u8
+#EXTINF:-1 tvg-id="in_star_sports_1_hd" tvg-logo="https://i.postimg.cc/R0Zcd2KY/Star-Sports-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 1  HD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_star_sports_1_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BD.T.SPORTS.HD" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS HD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BD.T.SPORTS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="in_star_sports_select_1_hd" tvg-logo="https://i.postimg.cc/cJLQhPwV/Star-Sports-Select-1.jpg" group-title="Xtream BDIX",IN: STAR SPORTS SELECT 1 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_star_sports_select_1_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.1.HD" tvg-logo="https://i.postimg.cc/jSpf7p9s/Sony-Ten-1-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 1 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="in_star_sports_3" tvg-logo="https://i.postimg.cc/7LS2MB8J/Star-Sports-3.jpg" group-title="Xtream BDIX",IN: STAR SPORTS 3
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_star_sports_3&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.2.HD" tvg-logo="https://i.postimg.cc/y8MRZM57/Sony-Ten-2-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 2 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.2.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bd_t_sports" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bd_t_sports&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.SONY.SPORTS.TEN.3.HD" tvg-logo="https://i.postimg.cc/g2ChZC5z/Sony-Ten-3-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 3 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.SONY.SPORTS.TEN.3.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bd_t_sports_hd" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Xtream BDIX",BD: T SPORTS HD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bd_t_sports_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.EUROSPORT.HD" tvg-logo="https://i.postimg.cc/wTbL6yQX/Eurosport.png" group-title="Xtream BDIX",IN: EUROSPORT HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.EUROSPORT.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="in_sony_sports_ten_1_hd" tvg-logo="https://i.postimg.cc/jSpf7p9s/Sony-Ten-1-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 1 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_sony_sports_ten_1_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.DD.SPORTS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTdfOJP55d6zXrtkFoztsv819RYM-Pq2ztPpNTfEZbhQbQLfCbjctD_xg&s=10" group-title="Xtream BDIX",IN: DD SPORTS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.DD.SPORTS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="in_sony_sports_ten_2_hd" tvg-logo="https://i.postimg.cc/y8MRZM57/Sony-Ten-2-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 2 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_sony_sports_ten_2_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.TEN.SPORTS.HD" tvg-logo="https://i.postimg.cc/8CL6ByQL/Ten-Sports.png" group-title="Xtream BDIX",PK: TEN SPORTS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.TEN.SPORTS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="in_sony_sports_ten_3_hd" tvg-logo="https://i.postimg.cc/g2ChZC5z/Sony-Ten-3-HD.jpg" group-title="Xtream BDIX",IN: SONY SPORTS TEN 3 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_sony_sports_ten_3_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.GEO.SUPER" tvg-logo="https://yt3.googleusercontent.com/PS74GxZJ690vehqUWjF3S6xC0p9hbaCbMxPgrQvUGzSEKk0Pkjawjn5gUdsWHXwld7BUxyiw=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",PK: GEO SUPER
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.GEO.SUPER&sm=.m3u8
+#EXTINF:-1 tvg-id="in_eurosport_hd" tvg-logo="https://i.postimg.cc/wTbL6yQX/Eurosport.png" group-title="Xtream BDIX",IN: EUROSPORT HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_eurosport_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.PTV.SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5zD0qEeBA-DrB-xVOjg4mrnoqQz2PWayac6duKIWNwR2dvR6ok6sn_o&s=10" group-title="Xtream BDIX",PK: PTV SPORTS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.PTV.SPORTS&sm=.m3u8
+#EXTINF:-1 tvg-id="in_dd_sports_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTdfOJP55d6zXrtkFoztsv819RYM-Pq2ztPpNTfEZbhQbQLfCbjctD_xg&s=10" group-title="Xtream BDIX",IN: DD SPORTS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_dd_sports_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="US.WILLOW.SPORTS.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFEJC6CKSFnDu3fuj33SQi5UDzbTVyNIBiPciOKS4HTAaTELAPNuWj4YRc&s=10" group-title="Xtream BDIX",US: WILLOW SPORTS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.WILLOW.SPORTS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_ten_sports_hd" tvg-logo="https://i.postimg.cc/8CL6ByQL/Ten-Sports.png" group-title="Xtream BDIX",PK: TEN SPORTS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_ten_sports_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="US.SKY.SPORTS.CRICKET" tvg-logo="https://i.postimg.cc/SxB9MB5F/SKY-SPORTS.png" group-title="Xtream BDIX",US: SKY SPORTS CRICKET
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.SKY.SPORTS.CRICKET&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_geo_super" tvg-logo="https://yt3.googleusercontent.com/PS74GxZJ690vehqUWjF3S6xC0p9hbaCbMxPgrQvUGzSEKk0Pkjawjn5gUdsWHXwld7BUxyiw=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",PK: GEO SUPER
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_geo_super&sm=.m3u8
 
-#EXTINF:-1 tvg-id="RED.BULL.TV" tvg-logo="https://i.postimg.cc/MpMRX6s8/Red-Bull-TV1667750027.jpg" group-title="Xtream BDIX",RED BULL TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=RED.BULL.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_ptv_sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5zD0qEeBA-DrB-xVOjg4mrnoqQz2PWayac6duKIWNwR2dvR6ok6sn_o&s=10" group-title="Xtream BDIX",PK: PTV SPORTS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_ptv_sports&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ANIMAL.PLANET.HD" tvg-logo="https://i.postimg.cc/285nRFhR/Animal-Planet1664974986.jpg" group-title="Xtream BDIX",ANIMAL PLANET HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ANIMAL.PLANET.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="us_willow_sports_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFEJC6CKSFnDu3fuj33SQi5UDzbTVyNIBiPciOKS4HTAaTELAPNuWj4YRc&s=10" group-title="Xtream BDIX",US: WILLOW SPORTS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=us_willow_sports_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DISCOVERY.BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0O1ejjJKEgkoqRJwQLvM0GG2XTriUykfKVw&s" group-title="Xtream BDIX",DISCOVERY BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DISCOVERY.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="us_sky_sports_cricket" tvg-logo="https://i.postimg.cc/SxB9MB5F/SKY-SPORTS.png" group-title="Xtream BDIX",US: SKY SPORTS CRICKET
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=us_sky_sports_cricket&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DISCOVERY.HD" tvg-logo="https://i.postimg.cc/PrFYtpQC/Discovery.jpg" group-title="Xtream BDIX",DISCOVERY HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DISCOVERY.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="red_bull_tv" tvg-logo="https://i.postimg.cc/MpMRX6s8/Red-Bull-TV1667750027.jpg" group-title="Xtream BDIX",RED BULL TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=red_bull_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DISCOVERY.SCIENCE" tvg-logo="https://i.postimg.cc/gkB8YXHX/Discovery-Science.jpg" group-title="Xtream BDIX",DISCOVERY SCIENCE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DISCOVERY.SCIENCE&sm=.m3u8
+#EXTINF:-1 tvg-id="animal_planet_hd" tvg-logo="https://i.postimg.cc/285nRFhR/Animal-Planet1664974986.jpg" group-title="Xtream BDIX",ANIMAL PLANET HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=animal_planet_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NAT.GEO.WILD.HD" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg" group-title="Xtream BDIX",NAT GEO WILD HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NAT.GEO.WILD.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="discovery_bangla" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0O1ejjJKEgkoqRJwQLvM0GG2XTriUykfKVw&s" group-title="Xtream BDIX",DISCOVERY BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=discovery_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="INVESTIGATION.DISCOVERY" tvg-logo="https://variety.com/wp-content/uploads/2014/07/investigation-discovery-logo.jpg?w=1000&h=563&crop=1" group-title="Xtream BDIX",INVESTIGATION DISCOVERY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=INVESTIGATION.DISCOVERY&sm=.m3u8
+#EXTINF:-1 tvg-id="discovery_hd" tvg-logo="https://i.postimg.cc/PrFYtpQC/Discovery.jpg" group-title="Xtream BDIX",DISCOVERY HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=discovery_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="WILD.EARTH" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQF61LFba5qezA/company-logo_200_200/company-logo_200_200/0/1660054209710/wildearthpets_logo?e=2147483647&v=beta&t=grvyZw8jukqwZO5Dbc523g2cOW4uS4335Ae8eAkLga0" group-title="Xtream BDIX",WILD EARTH
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=WILD.EARTH&sm=.m3u8
+#EXTINF:-1 tvg-id="discovery_science" tvg-logo="https://i.postimg.cc/gkB8YXHX/Discovery-Science.jpg" group-title="Xtream BDIX",DISCOVERY SCIENCE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=discovery_science&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TRAVEL.XP.HD" tvg-logo="https://i.postimg.cc/KYtMr9S5/Travel-XP1664976451.jpg" group-title="Xtream BDIX",TRAVEL XP HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TRAVEL.XP.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="nat_geo_wild_hd" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg" group-title="Xtream BDIX",NAT GEO WILD HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nat_geo_wild_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="US.SKY.SPORTS.FOOTBALL" tvg-logo="https://i.postimg.cc/SxB9MB5F/SKY-SPORTS.png" group-title="Xtream BDIX",US: SKY SPORTS FOOTBALL
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.SKY.SPORTS.FOOTBALL&sm=.m3u8
+#EXTINF:-1 tvg-id="investigation_discovery" tvg-logo="https://variety.com/wp-content/uploads/2014/07/investigation-discovery-logo.jpg?w=1000&h=563&crop=1" group-title="Xtream BDIX",INVESTIGATION DISCOVERY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=investigation_discovery&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.MAX.HD" tvg-logo="https://i.postimg.cc/P5gDwgcj/Sony-Max-HD.jpg" group-title="Xtream BDIX",SONY MAX HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.MAX.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="wild_earth" tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQF61LFba5qezA/company-logo_200_200/company-logo_200_200/0/1660054209710/wildearthpets_logo?e=2147483647&v=beta&t=grvyZw8jukqwZO5Dbc523g2cOW4uS4335Ae8eAkLga0" group-title="Xtream BDIX",WILD EARTH
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=wild_earth&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.GOLD.HD" tvg-logo="https://i.postimg.cc/P5gDwgcv/Star-Gold.jpg" group-title="Xtream BDIX",STAR GOLD HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.GOLD.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="travel_xp_hd" tvg-logo="https://i.postimg.cc/KYtMr9S5/Travel-XP1664976451.jpg" group-title="Xtream BDIX",TRAVEL XP HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=travel_xp_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.GOLD.2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Xtream BDIX",STAR GOLD 2
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.GOLD.2&sm=.m3u8
+#EXTINF:-1 tvg-id="us_sky_sports_football" tvg-logo="https://i.postimg.cc/SxB9MB5F/SKY-SPORTS.png" group-title="Xtream BDIX",US: SKY SPORTS FOOTBALL
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=us_sky_sports_football&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.GOLD.ROMANCE" tvg-logo="https://i.postimg.cc/0yTSwT36/Star-Gold-Romance.png" group-title="Xtream BDIX",STAR GOLD ROMANCE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.GOLD.ROMANCE&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_max_hd" tvg-logo="https://i.postimg.cc/P5gDwgcj/Sony-Max-HD.jpg" group-title="Xtream BDIX",SONY MAX HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_max_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.GOLD.THRILLS" tvg-logo="https://i.postimg.cc/MpCBQC4j/STAR-GOLD-THRILLS.png" group-title="Xtream BDIX",STAR GOLD THRILLS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.GOLD.THRILLS&sm=.m3u8
+#EXTINF:-1 tvg-id="star_gold_hd" tvg-logo="https://i.postimg.cc/P5gDwgcv/Star-Gold.jpg" group-title="Xtream BDIX",STAR GOLD HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.CINEPLEX.HD" tvg-logo="https://i.postimg.cc/hP3TSz1P/Color-Cineplex.jpg" group-title="Xtream BDIX",COLORS CINEPLEX HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.CINEPLEX.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_gold_2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Xtream BDIX",STAR GOLD 2
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_2&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.CINEPLEX.BOLLYWOOD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpr31wcZrjxrkAXiW87FMFf8CL752-Xj9YHQwYUBeXYL8Ty12H9XjPWJ4d&s=10" group-title="Xtream BDIX",COLORS CINEPLEX BOLLYWOOD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.CINEPLEX.BOLLYWOOD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_gold_romance" tvg-logo="https://i.postimg.cc/0yTSwT36/Star-Gold-Romance.png" group-title="Xtream BDIX",STAR GOLD ROMANCE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_romance&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.CINEPLEX.SUPERHIT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcse3rTIksBAXCqPOET3EBm5OX3YgPe-FL0xZmEAElhwAf1XX-df6IIAJi&s=10" group-title="Xtream BDIX",COLORS CINEPLEX SUPERHIT
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.CINEPLEX.SUPERHIT&sm=.m3u8
+#EXTINF:-1 tvg-id="star_gold_thrills" tvg-logo="https://i.postimg.cc/MpCBQC4j/STAR-GOLD-THRILLS.png" group-title="Xtream BDIX",STAR GOLD THRILLS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_thrills&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.CINEMA.HD" tvg-logo="https://i.postimg.cc/W3jJ9MTw/Zee-Cinema-HD.jpg" group-title="Xtream BDIX",ZEE CINEMA HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.CINEMA.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_cineplex_hd" tvg-logo="https://i.postimg.cc/hP3TSz1P/Color-Cineplex.jpg" group-title="Xtream BDIX",COLORS CINEPLEX HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_cineplex_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="HINDI.BIG.BOSS.24X7.2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDPZQ-vlfnoZsMQPBLBMXYbSU9SKYpk1sdbg650L3yiH3swl_UXro1itA&s=10" group-title="Xtream BDIX",Hindi Big Boss 24X7 2026
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=HINDI.BIG.BOSS.24X7.2026&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_cineplex_bollywood" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpr31wcZrjxrkAXiW87FMFf8CL752-Xj9YHQwYUBeXYL8Ty12H9XjPWJ4d&s=10" group-title="Xtream BDIX",COLORS CINEPLEX BOLLYWOOD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_cineplex_bollywood&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BOLLYWOOD.CLASSIC.HD" tvg-logo="https://images.squarespace-cdn.com/content/v1/63f66748474ef363a52a0c2a/cb43444c-32cc-4b78-b747-980a59481418/IMG_6219.JPG" group-title="Xtream BDIX",BOLLYWOOD CLASSIC HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BOLLYWOOD.CLASSIC.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_cineplex_superhit" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcse3rTIksBAXCqPOET3EBm5OX3YgPe-FL0xZmEAElhwAf1XX-df6IIAJi&s=10" group-title="Xtream BDIX",COLORS CINEPLEX SUPERHIT
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_cineplex_superhit&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.PLUS" tvg-logo="https://i.postimg.cc/zfTgSdZf/Star-Plus.jpg" group-title="Xtream BDIX",STAR PLUS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.PLUS&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_cinema_hd" tvg-logo="https://i.postimg.cc/W3jJ9MTw/Zee-Cinema-HD.jpg" group-title="Xtream BDIX",ZEE CINEMA HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_cinema_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.PLUS.HD" tvg-logo="https://i.postimg.cc/zfTgSdZf/Star-Plus.jpg" group-title="Xtream BDIX",STAR PLUS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.PLUS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="hindi_big_boss_24x7_2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDPZQ-vlfnoZsMQPBLBMXYbSU9SKYpk1sdbg650L3yiH3swl_UXro1itA&s=10" group-title="Xtream BDIX",Hindi Big Boss 24X7 2026
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=hindi_big_boss_24x7_2026&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.BHARAT.HD" tvg-logo="https://i.postimg.cc/bw7nt7Ms/Star-Bharat.jpg" group-title="Xtream BDIX",STAR BHARAT HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.BHARAT.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="bollywood_classic_hd" tvg-logo="https://images.squarespace-cdn.com/content/v1/63f66748474ef363a52a0c2a/cb43444c-32cc-4b78-b747-980a59481418/IMG_6219.JPG" group-title="Xtream BDIX",BOLLYWOOD CLASSIC HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bollywood_classic_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.TV.HD" tvg-logo="https://i.postimg.cc/sgkWhk8R/Sony-Entertainment.jpg" group-title="Xtream BDIX",SONY TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_plus" tvg-logo="https://i.postimg.cc/zfTgSdZf/Star-Plus.jpg" group-title="Xtream BDIX",STAR PLUS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_plus&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.SAB.HD" tvg-logo="https://i.postimg.cc/6pkZvkSt/Sony-SAB1681564997.jpg" group-title="Xtream BDIX",SONY SAB HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.SAB.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_plus_hd" tvg-logo="https://i.postimg.cc/zfTgSdZf/Star-Plus.jpg" group-title="Xtream BDIX",STAR PLUS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_plus_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZEE.TV.HD" tvg-logo="https://i.postimg.cc/ZRZyfr4P/Zee-TV.jpg" group-title="Xtream BDIX",ZEE TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZEE.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="star_bharat_hd" tvg-logo="https://i.postimg.cc/bw7nt7Ms/Star-Bharat.jpg" group-title="Xtream BDIX",STAR BHARAT HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_bharat_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="COLORS.HD" tvg-logo="https://i.postimg.cc/CL6kFBs1/Colors-HD.jpg" group-title="Xtream BDIX",COLORS HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=COLORS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_tv_hd" tvg-logo="https://i.postimg.cc/sgkWhk8R/Sony-Entertainment.jpg" group-title="Xtream BDIX",SONY TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TV.HD" tvg-logo="http://dvltv.cc:80/images/2WvPLplYlWaTLek95Onp6ERXCv5ahO7aCWtsXbL3qVpKc8TXwJCWBUM7ZXQNvER1Voaj4CFriXstnmhXcZ6onpxkIfd14H7i5jCjOVKQADM.jpg" group-title="Xtream BDIX",&TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_sab_hd" tvg-logo="https://i.postimg.cc/6pkZvkSt/Sony-SAB1681564997.jpg" group-title="Xtream BDIX",SONY SAB HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_sab_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DD.NATIONAL" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1WeavXlk1RScvwsjzg4ekesz_SeMuzb6N_mdF0RJHRqGg.png" group-title="Xtream BDIX",DD NATIONAL
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DD.NATIONAL&sm=.m3u8
+#EXTINF:-1 tvg-id="zee_tv_hd" tvg-logo="https://i.postimg.cc/ZRZyfr4P/Zee-TV.jpg" group-title="Xtream BDIX",ZEE TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zee_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DANGAL.TV" tvg-logo="http://dvltv.cc:80/images/0k_5PA7E1R_vsrOs-zCJVDudK_tsJkySI77_3zGQScfYRNv3v-GWm6pP4cf4vHvq1uHwOq2t25SytQrDuRscEA.png" group-title="Xtream BDIX",DANGAL TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DANGAL.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="colors_hd" tvg-logo="https://i.postimg.cc/CL6kFBs1/Colors-HD.jpg" group-title="Xtream BDIX",COLORS HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=colors_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DANGAL.2" tvg-logo="http://dvltv.cc:80/images/qsJaCCoaK_wup-OblreD9NE59y_8VUQHUk_5fUTtSGV7S4Hq28eZTp2QIT6TdzeaVzbsUlnyOICLOktK9VozyA.png" group-title="Xtream BDIX",DANGAL 2
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DANGAL.2&sm=.m3u8
+#EXTINF:-1 tvg-id="tv_hd" tvg-logo="http://dvltv.cc:80/images/2WvPLplYlWaTLek95Onp6ERXCv5ahO7aCWtsXbL3qVpKc8TXwJCWBUM7ZXQNvER1Voaj4CFriXstnmhXcZ6onpxkIfd14H7i5jCjOVKQADM.jpg" group-title="Xtream BDIX",&TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MANORANJAN.GRAND" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEH9-_vk8UkJDMoI35SoPeOnRVZxRs-Yg794P-BtbQ0A&s=10" group-title="Xtream BDIX",Manoranjan Grand
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MANORANJAN.GRAND&sm=.m3u8
+#EXTINF:-1 tvg-id="dd_national" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1WeavXlk1RScvwsjzg4ekesz_SeMuzb6N_mdF0RJHRqGg.png" group-title="Xtream BDIX",DD NATIONAL
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dd_national&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MANORANJAN.MOVIES" tvg-logo="http://dvltv.cc:80/images/sJEEQTGaMCJVWwyXghG1wWp_BErMC9Tlx1Z2PkiVbWvvFwazM3zuG-loK0uYe_y4.jpg" group-title="Xtream BDIX",Manoranjan Movies
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MANORANJAN.MOVIES&sm=.m3u8
+#EXTINF:-1 tvg-id="dangal_tv" tvg-logo="http://dvltv.cc:80/images/0k_5PA7E1R_vsrOs-zCJVDudK_tsJkySI77_3zGQScfYRNv3v-GWm6pP4cf4vHvq1uHwOq2t25SytQrDuRscEA.png" group-title="Xtream BDIX",DANGAL TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dangal_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MANORANJAN.PRIME" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTzpAPiXbg1VFRJmnf8n56QKEhfjzJF1n0OXBcW_VcbJ-rWJuCq2CjRe4&s=10" group-title="Xtream BDIX",Manoranjan Prime
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MANORANJAN.PRIME&sm=.m3u8
+#EXTINF:-1 tvg-id="dangal_2" tvg-logo="http://dvltv.cc:80/images/qsJaCCoaK_wup-OblreD9NE59y_8VUQHUk_5fUTtSGV7S4Hq28eZTp2QIT6TdzeaVzbsUlnyOICLOktK9VozyA.png" group-title="Xtream BDIX",DANGAL 2
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dangal_2&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ANJAN" tvg-logo="https://mediaready.videoready.tv/tatasky/image/fetch/f_auto,fl_lossy,q_auto,w_384,h_216/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-763-j5m2mbjk-v2/imageContent-763-j5m2mbjk-m2.png" group-title="Xtream BDIX",Anjan
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ANJAN&sm=.m3u8
+#EXTINF:-1 tvg-id="manoranjan_grand" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEH9-_vk8UkJDMoI35SoPeOnRVZxRs-Yg794P-BtbQ0A&s=10" group-title="Xtream BDIX",Manoranjan Grand
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=manoranjan_grand&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CANADA.ONE" tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSPO7k32sTGiEiGtpKbK9T8FU3ZHJrPa4ZiUKzNsA=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",CANADA ONE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CANADA.ONE&sm=.m3u8
+#EXTINF:-1 tvg-id="manoranjan_movies" tvg-logo="http://dvltv.cc:80/images/sJEEQTGaMCJVWwyXghG1wWp_BErMC9Tlx1Z2PkiVbWvvFwazM3zuG-loK0uYe_y4.jpg" group-title="Xtream BDIX",Manoranjan Movies
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=manoranjan_movies&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ABP.NEWS" tvg-logo="http://dvltv.cc:80/images/COkEO-FWL6Un57bQno1oDDZsiBeWCSjxPVZv0hLJ3dSAar7tj4MVnuhcxnJTCSFb-bKPPHY6kr51G54nOT36ag.png" group-title="Xtream BDIX",ABP NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ABP.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="manoranjan_prime" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTzpAPiXbg1VFRJmnf8n56QKEhfjzJF1n0OXBcW_VcbJ-rWJuCq2CjRe4&s=10" group-title="Xtream BDIX",Manoranjan Prime
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=manoranjan_prime&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DD.NEWS" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1UsFfqhiYHd7ItaL05lx9ZGEuv2J-f4cJsfQLJkOU-UqA.png" group-title="Xtream BDIX",DD NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DD.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="anjan" tvg-logo="https://mediaready.videoready.tv/tatasky/image/fetch/f_auto,fl_lossy,q_auto,w_384,h_216/https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-763-j5m2mbjk-v2/imageContent-763-j5m2mbjk-m2.png" group-title="Xtream BDIX",Anjan
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=anjan&sm=.m3u8
 
-#EXTINF:-1 tvg-id="9XM" tvg-logo="https://i.postimg.cc/X7v9ScFQ/9xn.jpg" group-title="Xtream BDIX",9XM
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=9XM&sm=.m3u8
+#EXTINF:-1 tvg-id="canada_one" tvg-logo="https://yt3.googleusercontent.com/ytc/AIf8zZSPO7k32sTGiEiGtpKbK9T8FU3ZHJrPa4ZiUKzNsA=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",CANADA ONE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=canada_one&sm=.m3u8
 
-#EXTINF:-1 tvg-id="9X.JALWA" tvg-logo="https://i.postimg.cc/CLKbTHDv/9x-jalwa.png" group-title="Xtream BDIX",9X JALWA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=9X.JALWA&sm=.m3u8
+#EXTINF:-1 tvg-id="abp_news" tvg-logo="http://dvltv.cc:80/images/COkEO-FWL6Un57bQno1oDDZsiBeWCSjxPVZv0hLJ3dSAar7tj4MVnuhcxnJTCSFb-bKPPHY6kr51G54nOT36ag.png" group-title="Xtream BDIX",ABP NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=abp_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="EPIC.MUSIC" tvg-logo="https://i.postimg.cc/C59mNg28/EPIC-MUSIC.jpg" group-title="Xtream BDIX",EPIC MUSIC
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=EPIC.MUSIC&sm=.m3u8
+#EXTINF:-1 tvg-id="dd_news" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1UsFfqhiYHd7ItaL05lx9ZGEuv2J-f4cJsfQLJkOU-UqA.png" group-title="Xtream BDIX",DD NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dd_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MTV.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-khORoQYR_abfGGbojAj0-2RXctDvQ_2KxXBdvpOT1IMcEfjHhCGvaG8&s=10" group-title="Xtream BDIX",MTV HD +
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MTV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="9xm" tvg-logo="https://i.postimg.cc/X7v9ScFQ/9xn.jpg" group-title="Xtream BDIX",9XM
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=9xm&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZOOM" tvg-logo="https://i.postimg.cc/HxH7SQd3/Zoom-Music.png" group-title="Xtream BDIX",ZOOM
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZOOM&sm=.m3u8
+#EXTINF:-1 tvg-id="9x_jalwa" tvg-logo="https://i.postimg.cc/CLKbTHDv/9x-jalwa.png" group-title="Xtream BDIX",9X JALWA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=9x_jalwa&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MUSIC.INDIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4KgUcxbg3Tc3DR956JhsXvJtZHJrwGQyOOA&usqp=CAU" group-title="Xtream BDIX",MUSIC INDIA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MUSIC.INDIA&sm=.m3u8
+#EXTINF:-1 tvg-id="epic_music" tvg-logo="https://i.postimg.cc/C59mNg28/EPIC-MUSIC.jpg" group-title="Xtream BDIX",EPIC MUSIC
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=epic_music&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.JOO.MUSIC" tvg-logo="https://i.postimg.cc/bwDbdymx/joo-music.png" group-title="Xtream BDIX",PK:  JOO MUSIC
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.JOO.MUSIC&sm=.m3u8
+#EXTINF:-1 tvg-id="mtv_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-khORoQYR_abfGGbojAj0-2RXctDvQ_2KxXBdvpOT1IMcEfjHhCGvaG8&s=10" group-title="Xtream BDIX",MTV HD +
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=mtv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BHOJPURI.CINEMA" tvg-logo="http://dvltv.cc:80/images/_kCfWxJ7xY1epHYDdSJ0VqXyRtgRG3I0xqlnqUKeDynLGyx6aG0xf_pWF3_EkDthVlWCGp-1oprpdgMxEA0QWg.png" group-title="Xtream BDIX",BHOJPURI CINEMA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BHOJPURI.CINEMA&sm=.m3u8
+#EXTINF:-1 tvg-id="zoom" tvg-logo="https://i.postimg.cc/HxH7SQd3/Zoom-Music.png" group-title="Xtream BDIX",ZOOM
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zoom&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ISAI.ARUVI.TV" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1W-2WuxhuylXKc2L5ir9BEcmbJIhb4q_Yb-TMFEx0JaDg.png" group-title="Xtream BDIX",ISAI ARUVI TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ISAI.ARUVI.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="music_india" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4KgUcxbg3Tc3DR956JhsXvJtZHJrwGQyOOA&usqp=CAU" group-title="Xtream BDIX",MUSIC INDIA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=music_india&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.HUM.TV.HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh_T_jNcl26e1Q9Hf1t4GWZc0jQs_Bs9sStw&s" group-title="Xtream BDIX",PK: HUM TV HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.HUM.TV.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_joo_music" tvg-logo="https://i.postimg.cc/bwDbdymx/joo-music.png" group-title="Xtream BDIX",PK:  JOO MUSIC
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_joo_music&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PK.HUM.SITARAY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFKRgPPTmNMmXUSUIFOlUhjvTLYyAZEr6aFA&s" group-title="Xtream BDIX",PK: HUM SITARAY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PK.HUM.SITARAY&sm=.m3u8
+#EXTINF:-1 tvg-id="bhojpuri_cinema" tvg-logo="http://dvltv.cc:80/images/_kCfWxJ7xY1epHYDdSJ0VqXyRtgRG3I0xqlnqUKeDynLGyx6aG0xf_pWF3_EkDthVlWCGp-1oprpdgMxEA0QWg.png" group-title="Xtream BDIX",BHOJPURI CINEMA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bhojpuri_cinema&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NICK.BANGLA" tvg-logo="http://dvltv.cc:80/images/GdrGXE2y21DtmsglcwNKPgzNWo710ER22VAczkeUvha8ZnaiFgFk3u1EmpxvivgrKF3LRJ_r3IlPQLSBK8DJJzogAL7T5EcpFGX__xklKBc.png" group-title="Xtream BDIX",NICK BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NICK.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="isai_aruvi_tv" tvg-logo="http://dvltv.cc:80/images/juv6yrxQMQv-SRQ2nfWHcGG_g8sWjGoOVOKOOV9ro1W-2WuxhuylXKc2L5ir9BEcmbJIhb4q_Yb-TMFEx0JaDg.png" group-title="Xtream BDIX",ISAI ARUVI TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=isai_aruvi_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IN.CARTOON.NETWORK" tvg-logo="https://i.postimg.cc/TYHgRLJR/CN.jpg" group-title="Xtream BDIX",IN: CARTOON NETWORK
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IN.CARTOON.NETWORK&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_hum_tv_hd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh_T_jNcl26e1Q9Hf1t4GWZc0jQs_Bs9sStw&s" group-title="Xtream BDIX",PK: HUM TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_hum_tv_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.YAY" tvg-logo="https://i.postimg.cc/XYR5CRhY/Sony-YAY1667728254.jpg" group-title="Xtream BDIX",SONY YAY !
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.YAY&sm=.m3u8
+#EXTINF:-1 tvg-id="pk_hum_sitaray" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFKRgPPTmNMmXUSUIFOlUhjvTLYyAZEr6aFA&s" group-title="Xtream BDIX",PK: HUM SITARAY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=pk_hum_sitaray&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DISNEY.HINDI" tvg-logo="https://static.wikia.nocookie.net/dreamfiction/images/a/a5/Disney_Channel_in_Hindi_logo.png/revision/latest?cb=20220316213211" group-title="Xtream BDIX",Disney hindi
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DISNEY.HINDI&sm=.m3u8
+#EXTINF:-1 tvg-id="nick_bangla" tvg-logo="http://dvltv.cc:80/images/GdrGXE2y21DtmsglcwNKPgzNWo710ER22VAczkeUvha8ZnaiFgFk3u1EmpxvivgrKF3LRJ_r3IlPQLSBK8DJJzogAL7T5EcpFGX__xklKBc.png" group-title="Xtream BDIX",NICK BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nick_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NICK.JR" tvg-logo="http://dvltv.cc:80/images/M9Z8NXHkjXZknv9n8eXa3X7_j7IrvOWiSkURv4BjLKQEjf15d1oq0OAfYRLgWnRPDZhpNIzK2JaACXhthuFOONFmuVaWqFrjjderZMEvojs.jpg" group-title="Xtream BDIX",NICK JR
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NICK.JR&sm=.m3u8
+#EXTINF:-1 tvg-id="in_cartoon_network" tvg-logo="https://i.postimg.cc/TYHgRLJR/CN.jpg" group-title="Xtream BDIX",IN: CARTOON NETWORK
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=in_cartoon_network&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DISNEY.JUNIOR" tvg-logo="https://i.postimg.cc/kXhKn6vV/Disney-Junior.jpg" group-title="Xtream BDIX",DISNEY JUNIOR
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DISNEY.JUNIOR&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_yay" tvg-logo="https://i.postimg.cc/XYR5CRhY/Sony-YAY1667728254.jpg" group-title="Xtream BDIX",SONY YAY !
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_yay&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SPOCETOON" tvg-logo="http://dvltv.cc:80/images/bvhI6fp_7_z9lNKorKwS1Kf3J4sbzaankDIiwFiJcq4-z7n0u8tVc7eQzku6iAhhk2RiNeOWqvrWC4ZKYSECYjkL53gJrGQ_JANjomWHv-w.jpg" group-title="Xtream BDIX",SPOCETOON
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SPOCETOON&sm=.m3u8
+#EXTINF:-1 tvg-id="disney_hindi" tvg-logo="https://static.wikia.nocookie.net/dreamfiction/images/a/a5/Disney_Channel_in_Hindi_logo.png/revision/latest?cb=20220316213211" group-title="Xtream BDIX",Disney hindi
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=disney_hindi&sm=.m3u8
 
-#EXTINF:-1 tvg-id="STAR.MOVIES.HD" tvg-logo="https://i.postimg.cc/k5WbFj3X/Star-Movies.jpg" group-title="Xtream BDIX",STAR MOVIES HD*
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=STAR.MOVIES.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="nick_jr" tvg-logo="http://dvltv.cc:80/images/M9Z8NXHkjXZknv9n8eXa3X7_j7IrvOWiSkURv4BjLKQEjf15d1oq0OAfYRLgWnRPDZhpNIzK2JaACXhthuFOONFmuVaWqFrjjderZMEvojs.jpg" group-title="Xtream BDIX",NICK JR
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nick_jr&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.PIX.HD" tvg-logo="https://i.postimg.cc/7ZFz2Fc4/Sony-Pix-HD.jpg" group-title="Xtream BDIX",SONY PIX HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.PIX.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="disney_junior" tvg-logo="https://i.postimg.cc/kXhKn6vV/Disney-Junior.jpg" group-title="Xtream BDIX",DISNEY JUNIOR
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=disney_junior&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ACTION.HOLLYWOOD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTuPIZK7XATqAXcivrau2YtJG4-YKgJK7mRg&s" group-title="Xtream BDIX",ACTION HOLLYWOOD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ACTION.HOLLYWOOD&sm=.m3u8
+#EXTINF:-1 tvg-id="spocetoon" tvg-logo="http://dvltv.cc:80/images/bvhI6fp_7_z9lNKorKwS1Kf3J4sbzaankDIiwFiJcq4-z7n0u8tVc7eQzku6iAhhk2RiNeOWqvrWC4ZKYSECYjkL53gJrGQ_JANjomWHv-w.jpg" group-title="Xtream BDIX",SPOCETOON
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=spocetoon&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NASA.TV" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nasa-tv-us.svg" group-title="Xtream BDIX",NASA TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NASA.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="star_movies_hd" tvg-logo="https://i.postimg.cc/k5WbFj3X/Star-Movies.jpg" group-title="Xtream BDIX",STAR MOVIES HD*
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_movies_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="VIASAT.NATURE" tvg-logo="" group-title="Xtream BDIX",VIASAT NATURE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=VIASAT.NATURE&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_pix_hd" tvg-logo="https://i.postimg.cc/7ZFz2Fc4/Sony-Pix-HD.jpg" group-title="Xtream BDIX",SONY PIX HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_pix_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DMAX" tvg-logo="http://dvltv.cc:80/images/viO2srwv-16aYih33z8boey62LCOWzmQk_Y2avjj9QkR5jujiLmxo2RQP1nOrQ5abAI5Yau_dKKzvaFKdybsVVEvmSiKRS_ua2xy1lLNUYQ.png" group-title="Xtream BDIX",DMAX
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DMAX&sm=.m3u8
+#EXTINF:-1 tvg-id="action_hollywood" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTuPIZK7XATqAXcivrau2YtJG4-YKgJK7mRg&s" group-title="Xtream BDIX",ACTION HOLLYWOOD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=action_hollywood&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SONY.BBC.EARTH.HD" tvg-logo="https://i.postimg.cc/MKG12bVq/BBC-Earth.jpg" group-title="Xtream BDIX",SONY BBC EARTH HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SONY.BBC.EARTH.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="nasa_tv" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nasa-tv-us.svg" group-title="Xtream BDIX",NASA TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nasa_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="AL.JAZEERA" tvg-logo="https://i.postimg.cc/xTdLDyHZ/AL-Jazeera1664975495.jpg" group-title="Xtream BDIX",AL JAZEERA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AL.JAZEERA&sm=.m3u8
+#EXTINF:-1 tvg-id="viasat_nature" tvg-logo="" group-title="Xtream BDIX",VIASAT NATURE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=viasat_nature&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NHK.WORLD.JAPAN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMPLgd89Pwcq87K0C0g5wJy8AqFK01lOgOdOWqAosVt7tJatvx2YHaJh18&s=10" group-title="Xtream BDIX",NHK WORLD (JAPAN)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NHK.WORLD.JAPAN&sm=.m3u8
+#EXTINF:-1 tvg-id="dmax" tvg-logo="http://dvltv.cc:80/images/viO2srwv-16aYih33z8boey62LCOWzmQk_Y2avjj9QkR5jujiLmxo2RQP1nOrQ5abAI5Yau_dKKzvaFKdybsVVEvmSiKRS_ua2xy1lLNUYQ.png" group-title="Xtream BDIX",DMAX
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dmax&sm=.m3u8
 
-#EXTINF:-1 tvg-id="US.SKY.NEWS" tvg-logo="https://play-lh.googleusercontent.com/nTCkz9OxYES9hy2PgIrrSkzvtYT-zAZNHTLFoyV96iYaKcXgE4G_XDDEjmtZxzw0_4ZIy7P3g3yf8YFjXA7Vgg" group-title="Xtream BDIX",US: SKY NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.SKY.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="sony_bbc_earth_hd" tvg-logo="https://i.postimg.cc/MKG12bVq/BBC-Earth.jpg" group-title="Xtream BDIX",SONY BBC EARTH HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sony_bbc_earth_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="US.FOX.NEWS" tvg-logo="https://static.vecteezy.com/system/resources/previews/073/494/729/non_2x/fox-news-logo-glossy-circle-icon-with-transparent-background-free-png.png" group-title="Xtream BDIX",US: FOX  NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=US.FOX.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="al_jazeera" tvg-logo="https://i.postimg.cc/xTdLDyHZ/AL-Jazeera1664975495.jpg" group-title="Xtream BDIX",AL JAZEERA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=al_jazeera&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ABC.NEWS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUBBlfSokHfNpt6Yvw9uv7sDGp8kQcmsBHhKBxZ0NRxw2gv--28JN1wJCm&s=10" group-title="Xtream BDIX",ABC NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ABC.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="nhk_world_japan" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMPLgd89Pwcq87K0C0g5wJy8AqFK01lOgOdOWqAosVt7tJatvx2YHaJh18&s=10" group-title="Xtream BDIX",NHK WORLD (JAPAN)
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nhk_world_japan&sm=.m3u8
 
-#EXTINF:-1 tvg-id="AAJ.TAK.HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/aaj_tak_international.png" group-title="Xtream BDIX",AAJ TAK HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AAJ.TAK.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="us_sky_news" tvg-logo="https://play-lh.googleusercontent.com/nTCkz9OxYES9hy2PgIrrSkzvtYT-zAZNHTLFoyV96iYaKcXgE4G_XDDEjmtZxzw0_4ZIy7P3g3yf8YFjXA7Vgg" group-title="Xtream BDIX",US: SKY NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=us_sky_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NDTV" tvg-logo="https://i.postimg.cc/6QQvDTRv/ndtv.png" group-title="Xtream BDIX",NDTV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NDTV&sm=.m3u8
+#EXTINF:-1 tvg-id="us_fox_news" tvg-logo="https://static.vecteezy.com/system/resources/previews/073/494/729/non_2x/fox-news-logo-glossy-circle-icon-with-transparent-background-free-png.png" group-title="Xtream BDIX",US: FOX  NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=us_fox_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GOOD.NEWS.TODAY" tvg-logo="https://www.lyngsat-logo.com/logo/tv/gg/good-news-today-in.png" group-title="Xtream BDIX",GOOD NEWS TODAY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GOOD.NEWS.TODAY&sm=.m3u8
+#EXTINF:-1 tvg-id="abc_news" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUBBlfSokHfNpt6Yvw9uv7sDGp8kQcmsBHhKBxZ0NRxw2gv--28JN1wJCm&s=10" group-title="Xtream BDIX",ABC NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=abc_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IND.ZEE.BUSINESS" tvg-logo="https://yt3.googleusercontent.com/sxHEe-On1euLaHO6gssZiJXWQpRgjy7duGBWC9qPmDEul_AfSvthGaGOc3uRZEhTUchMBEOJlp0=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",IND: ZEE BUSINESS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IND.ZEE.BUSINESS&sm=.m3u8
+#EXTINF:-1 tvg-id="aaj_tak_hd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/aaj_tak_international.png" group-title="Xtream BDIX",AAJ TAK HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=aaj_tak_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IND.ZEE.NEWS" tvg-logo="https://i.postimg.cc/h4X0XZXd/zeenews.png" group-title="Xtream BDIX",IND: ZEE NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IND.ZEE.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="ndtv" tvg-logo="https://i.postimg.cc/6QQvDTRv/ndtv.png" group-title="Xtream BDIX",NDTV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ndtv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MAKKAH.LIVE" tvg-logo="https://play-lh.googleusercontent.com/4T4tSQ7e3xi1a2z0Sx-GhUWSst3_oK2ibLv0CB0yyicizJ8InCuJ7iSa84jKYkgqyPddi-CTCnILzvU3IJL9uw" group-title="Xtream BDIX",MAKKAH LIVE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MAKKAH.LIVE&sm=.m3u8
+#EXTINF:-1 tvg-id="good_news_today" tvg-logo="https://www.lyngsat-logo.com/logo/tv/gg/good-news-today-in.png" group-title="Xtream BDIX",GOOD NEWS TODAY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=good_news_today&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MADANI.TV.BANGLA" tvg-logo="https://i.postimg.cc/YCGgjrdf/Madani1664977182.jpg" group-title="Xtream BDIX",MADANI TV BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MADANI.TV.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="ind_zee_business" tvg-logo="https://yt3.googleusercontent.com/sxHEe-On1euLaHO6gssZiJXWQpRgjy7duGBWC9qPmDEul_AfSvthGaGOc3uRZEhTUchMBEOJlp0=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",IND: ZEE BUSINESS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ind_zee_business&sm=.m3u8
 
-#EXTINF:-1 tvg-id="EPIC" tvg-logo="https://i.postimg.cc/C59mNg28/EPIC-MUSIC.jpg" group-title="Xtream BDIX",EPIC
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=EPIC&sm=.m3u8
+#EXTINF:-1 tvg-id="ind_zee_news" tvg-logo="https://i.postimg.cc/h4X0XZXd/zeenews.png" group-title="Xtream BDIX",IND: ZEE NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ind_zee_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TRACE.URBAN" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JJDehtUDbCk-vSiipsy_eTrpI12vw9-LVnKUrlZOBXlD.png" group-title="Xtream BDIX",TRACE URBAN
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TRACE.URBAN&sm=.m3u8
+#EXTINF:-1 tvg-id="makkah_live" tvg-logo="https://play-lh.googleusercontent.com/4T4tSQ7e3xi1a2z0Sx-GhUWSst3_oK2ibLv0CB0yyicizJ8InCuJ7iSa84jKYkgqyPddi-CTCnILzvU3IJL9uw" group-title="Xtream BDIX",MAKKAH LIVE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=makkah_live&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TRACE.LATINA" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JLXY-nnQYdBggS9WFmc5ChQnmcKaSf2R_VDwovjDE3_M.png" group-title="Xtream BDIX",TRACE LATINA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TRACE.LATINA&sm=.m3u8
+#EXTINF:-1 tvg-id="madani_tv_bangla" tvg-logo="https://i.postimg.cc/YCGgjrdf/Madani1664977182.jpg" group-title="Xtream BDIX",MADANI TV BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=madani_tv_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ARIRANG.TV" tvg-logo="https://cdn.theorg.com/78660ec3-1157-4f38-9256-81a539d3d3ca_medium.jpg" group-title="Xtream BDIX",ARIRANG TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ARIRANG.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="epic" tvg-logo="https://i.postimg.cc/C59mNg28/EPIC-MUSIC.jpg" group-title="Xtream BDIX",EPIC
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=epic&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CBS.NEWS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT7y4xIRgPOpVOvt-MrTKm2XhEqNio4EVbzcb-ZXcQb4ynEhMJSSk3uMRe&s=10" group-title="Xtream BDIX",CBS NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CBS.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="trace_urban" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JJDehtUDbCk-vSiipsy_eTrpI12vw9-LVnKUrlZOBXlD.png" group-title="Xtream BDIX",TRACE URBAN
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=trace_urban&sm=.m3u8
 
-#EXTINF:-1 tvg-id="IND.WION" tvg-logo="https://photos.prnewswire.com/prnfull/20161208/447017LOGO?max=500" group-title="Xtream BDIX",IND: WION
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=IND.WION&sm=.m3u8
+#EXTINF:-1 tvg-id="trace_latina" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JLXY-nnQYdBggS9WFmc5ChQnmcKaSf2R_VDwovjDE3_M.png" group-title="Xtream BDIX",TRACE LATINA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=trace_latina&sm=.m3u8
 
-#EXTINF:-1 tvg-id="REPUBLIC.BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3qUuSmC90CGfMYW2naH4j4e1bRn8K2wsR5g&usqp=CAU" group-title="Xtream BDIX",REPUBLIC BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=REPUBLIC.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="arirang_tv" tvg-logo="https://cdn.theorg.com/78660ec3-1157-4f38-9256-81a539d3d3ca_medium.jpg" group-title="Xtream BDIX",ARIRANG TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=arirang_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DEEN.TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnzAFof8QTZ9QN5dn4Qz57QP-N90K-WPwxdAT-eOIWKKfM6GWBXOE-firA6Mw8wisot_U&usqp=CAU" group-title="Xtream BDIX",DEEN TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DEEN.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="cbs_news" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT7y4xIRgPOpVOvt-MrTKm2XhEqNio4EVbzcb-ZXcQb4ynEhMJSSk3uMRe&s=10" group-title="Xtream BDIX",CBS NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=cbs_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DHAKA.FM.90.4" tvg-logo="http://dvltv.cc:80/images/KJwy_HFuDxDvI1XyXXNLef810magYyo_s0bmax156VJYbRzd6bLrFmVZK6m2mn3vGk9M57rfkfkJEC1Y3IsDuWR7QehHpUdhsxUFoG96EavK58h4xX57ZazdEVWmjP2Z7Xk3oy4FSj8t1-xjKeSJUg.png" group-title="Xtream BDIX",Dhaka FM 90.4
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DHAKA.FM.90.4&sm=.m3u8
+#EXTINF:-1 tvg-id="ind_wion" tvg-logo="https://photos.prnewswire.com/prnfull/20161208/447017LOGO?max=500" group-title="Xtream BDIX",IND: WION
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ind_wion&sm=.m3u8
 
-#EXTINF:-1 tvg-id="AL.QURAN.BANGLA" tvg-logo="https://play-lh.googleusercontent.com/l9OsGvbCdlrwgr4pHliVLk89rY5MjoY5ZLHXRwlIBGjvOw8A9w4m2L3MhcDcjbNWPD0" group-title="Xtream BDIX",AL-QURAN BANGLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AL.QURAN.BANGLA&sm=.m3u8
+#EXTINF:-1 tvg-id="republic_bangla" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3qUuSmC90CGfMYW2naH4j4e1bRn8K2wsR5g&usqp=CAU" group-title="Xtream BDIX",REPUBLIC BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=republic_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="RADIO.BANGLA.ROCK" tvg-logo="http://dvltv.cc:80/images/Bh_KsKKmAFbCbf59m4eiZEnccidNRRgqyAPGgRXzyKs2OCQZpkgd3Qio9cFPGfRfgjvGgio6Mu2lvPwi7RAfGQ.png" group-title="Xtream BDIX",Radio Bangla Rock
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=RADIO.BANGLA.ROCK&sm=.m3u8
+#EXTINF:-1 tvg-id="deen_tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnzAFof8QTZ9QN5dn4Qz57QP-N90K-WPwxdAT-eOIWKKfM6GWBXOE-firA6Mw8wisot_U&usqp=CAU" group-title="Xtream BDIX",DEEN TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=deen_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="RADIO.PADMA.99.2.FM" tvg-logo="http://dvltv.cc:80/images/JrANNjXkWXHlOZ0yr6G3smBODkQs-UXqK_-YkkrbjPAlLNiWAyZGdvAJ9aTg0I7lmpGNRb7-DgoXVlt5sH9k7tP76Tth8qvTZQKWYouZZaM.jpg" group-title="Xtream BDIX",Radio Padma – 99.2 FM
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=RADIO.PADMA.99.2.FM&sm=.m3u8
+#EXTINF:-1 tvg-id="dhaka_fm_90_4" tvg-logo="http://dvltv.cc:80/images/KJwy_HFuDxDvI1XyXXNLef810magYyo_s0bmax156VJYbRzd6bLrFmVZK6m2mn3vGk9M57rfkfkJEC1Y3IsDuWR7QehHpUdhsxUFoG96EavK58h4xX57ZazdEVWmjP2Z7Xk3oy4FSj8t1-xjKeSJUg.png" group-title="Xtream BDIX",Dhaka FM 90.4
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dhaka_fm_90_4&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLA.HITS" tvg-logo="http://dvltv.cc:80/images/2VTlBNlGqPROv0wHeUrRxe_QuqH5qqYJyTB-yuuaMyfh1UVl8X3UNGbJ-Hs_tsz0CD0kwFCIKeoQ5iDInLrKsEO1uXfQIiFQGfioTVJV5qvliBbspJSqwZDtsJyWDTHF.jpg" group-title="Xtream BDIX",BANGLA HITS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLA.HITS&sm=.m3u8
+#EXTINF:-1 tvg-id="al_quran_bangla" tvg-logo="https://play-lh.googleusercontent.com/l9OsGvbCdlrwgr4pHliVLk89rY5MjoY5ZLHXRwlIBGjvOw8A9w4m2L3MhcDcjbNWPD0" group-title="Xtream BDIX",AL-QURAN BANGLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=al_quran_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PEACE.TV.BENGALI" tvg-logo="" group-title="Xtream BDIX",PEACE TV BENGALI
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PEACE.TV.BENGALI&sm=.m3u8
+#EXTINF:-1 tvg-id="radio_bangla_rock" tvg-logo="http://dvltv.cc:80/images/Bh_KsKKmAFbCbf59m4eiZEnccidNRRgqyAPGgRXzyKs2OCQZpkgd3Qio9cFPGfRfgjvGgio6Mu2lvPwi7RAfGQ.png" group-title="Xtream BDIX",Radio Bangla Rock
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=radio_bangla_rock&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NDTV.24X7" tvg-logo="http://dvltv.cc:80/images/COkEO-FWL6Un57bQno1oDGsPmceb03f7tUhDbst-RfHC2esKBQ-4Qz4HOTXpW3tgBwXoMzx6xTYhVuD7NTMuqg.png" group-title="Xtream BDIX",NDTV 24x7
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NDTV.24X7&sm=.m3u8
+#EXTINF:-1 tvg-id="radio_padma_99_2_fm" tvg-logo="http://dvltv.cc:80/images/JrANNjXkWXHlOZ0yr6G3smBODkQs-UXqK_-YkkrbjPAlLNiWAyZGdvAJ9aTg0I7lmpGNRb7-DgoXVlt5sH9k7tP76Tth8qvTZQKWYouZZaM.jpg" group-title="Xtream BDIX",Radio Padma – 99.2 FM
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=radio_padma_99_2_fm&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TLC" tvg-logo="http://dvltv.cc:80/images/75mS1N-_kVovMbndWvS0K0g8Tc1xC2jAsX7-UjNLMSBxlt_lcFMLb0KOkk9tdBf7rw7GMwAH2t9su7K3-GMiwYbCJXaon_PKY5p1uoSsVvfKLDUmd83I9lXCnTWn3Luu.png" group-title="Xtream BDIX",TLC
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TLC&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_hits" tvg-logo="http://dvltv.cc:80/images/2VTlBNlGqPROv0wHeUrRxe_QuqH5qqYJyTB-yuuaMyfh1UVl8X3UNGbJ-Hs_tsz0CD0kwFCIKeoQ5iDInLrKsEO1uXfQIiFQGfioTVJV5qvliBbspJSqwZDtsJyWDTHF.jpg" group-title="Xtream BDIX",BANGLA HITS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_hits&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BBC.NEWS" tvg-logo="http://www.tmsimg.com/assets/s19037_ll_h3_aa.png" group-title="Xtream BDIX",BBC NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BBC.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="peace_tv_bengali" tvg-logo="" group-title="Xtream BDIX",PEACE TV BENGALI
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=peace_tv_bengali&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CNN.INTERNATIONLA" tvg-logo="https://i.postimg.cc/TYHgRLJ2/CNN.jpg" group-title="Xtream BDIX",CNN INTERNATIONLA
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CNN.INTERNATIONLA&sm=.m3u8
+#EXTINF:-1 tvg-id="ndtv_24x7" tvg-logo="http://dvltv.cc:80/images/COkEO-FWL6Un57bQno1oDGsPmceb03f7tUhDbst-RfHC2esKBQ-4Qz4HOTXpW3tgBwXoMzx6xTYhVuD7NTMuqg.png" group-title="Xtream BDIX",NDTV 24x7
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ndtv_24x7&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL.S.HD" tvg-logo="https://yt3.googleusercontent.com/x1hmd2MIH26ElCTVHw1tl4NQU5Yw2PacdBmJ3c0CQFrlhsIx5tCfQcjBxULHUPWYmD6Nff9U=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",CHANNEL S HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.S.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="tlc" tvg-logo="http://dvltv.cc:80/images/75mS1N-_kVovMbndWvS0K0g8Tc1xC2jAsX7-UjNLMSBxlt_lcFMLb0KOkk9tdBf7rw7GMwAH2t9su7K3-GMiwYbCJXaon_PKY5p1uoSsVvfKLDUmd83I9lXCnTWn3Luu.png" group-title="Xtream BDIX",TLC
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tlc&sm=.m3u8
 
-#EXTINF:-1 tvg-id="QURAN.TV" tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",QURAN TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=QURAN.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="bbc_news" tvg-logo="http://www.tmsimg.com/assets/s19037_ll_h3_aa.png" group-title="Xtream BDIX",BBC NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bbc_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GREEN.TV" tvg-logo="https://i.postimg.cc/fRtXkz8d/Green-TV.png" group-title="Xtream BDIX",GREEN TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GREEN.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="cnn_internationla" tvg-logo="https://i.postimg.cc/TYHgRLJ2/CNN.jpg" group-title="Xtream BDIX",CNN INTERNATIONLA
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=cnn_internationla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TRACE.SPORT.STARS.HD" tvg-logo="http://dvltv.cc:80/images/JvtgpZC27G_dN8M6paNBr7ldsPpjHWDNZPvDuUItnD1DzOy0OP8cjaoA3sMNb1Ga-aYYRxjp0JRZOAsyVCpgRQ.png" group-title="Xtream BDIX",TRACE Sport Stars HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TRACE.SPORT.STARS.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_s_hd" tvg-logo="https://yt3.googleusercontent.com/x1hmd2MIH26ElCTVHw1tl4NQU5Yw2PacdBmJ3c0CQFrlhsIx5tCfQcjBxULHUPWYmD6Nff9U=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",CHANNEL S HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_s_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="B4U.MUSIC" tvg-logo="https://i.postimg.cc/RhPN5Cm7/channels4-profile.jpg" group-title="Xtream BDIX",B4U MUSIC
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=B4U.MUSIC&sm=.m3u8
+#EXTINF:-1 tvg-id="quran_tv" tvg-logo="https://yt3.ggpht.com/ytc/AMLnZu_Gxy8ywjMY6_YPX-1uYtUGA56FOfDoBsH62-ekNA=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",QURAN TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=quran_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZING" tvg-logo="https://logowik.com/content/uploads/images/4104-zing-tv-new.webp" group-title="Xtream BDIX",ZING
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZING&sm=.m3u8
+#EXTINF:-1 tvg-id="green_tv" tvg-logo="https://i.postimg.cc/fRtXkz8d/Green-TV.png" group-title="Xtream BDIX",GREEN TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=green_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MBC.BOLLYWOOD.HD" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JAadNY5rNFfNo_BIO8sfm8XmnYWGEtKTKWYANU6eTwYo.png" group-title="Xtream BDIX",MBC BOLLYWOOD HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MBC.BOLLYWOOD.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="trace_sport_stars_hd" tvg-logo="http://dvltv.cc:80/images/JvtgpZC27G_dN8M6paNBr7ldsPpjHWDNZPvDuUItnD1DzOy0OP8cjaoA3sMNb1Ga-aYYRxjp0JRZOAsyVCpgRQ.png" group-title="Xtream BDIX",TRACE Sport Stars HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=trace_sport_stars_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="9X.JHAKAAS" tvg-logo="https://i.postimg.cc/pXdKbY8s/9x-JHAKAAS.png" group-title="Xtream BDIX",9X JHAKAAS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=9X.JHAKAAS&sm=.m3u8
+#EXTINF:-1 tvg-id="b4u_music" tvg-logo="https://i.postimg.cc/RhPN5Cm7/channels4-profile.jpg" group-title="Xtream BDIX",B4U MUSIC
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=b4u_music&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MR.BEAN.HD.KIDS" tvg-logo="https://i.ytimg.com/vi/DyFEDjFpHlw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCcYqhaiHekH0a7S_9LjPWY0-Bjog" group-title="Xtream BDIX",MR BEAN HD KIDS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MR.BEAN.HD.KIDS&sm=.m3u8
+#EXTINF:-1 tvg-id="zing" tvg-logo="https://logowik.com/content/uploads/images/4104-zing-tv-new.webp" group-title="Xtream BDIX",ZING
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zing&sm=.m3u8
 
-#EXTINF:-1 tvg-id="DW.NEWS" tvg-logo="https://i.postimg.cc/15Yw9nrN/DW-TV.jpg" group-title="Xtream BDIX",DW NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=DW.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="mbc_bollywood_hd" tvg-logo="http://dvltv.cc:80/images/QCqX5p5x3Y181Q8jwb82JAadNY5rNFfNo_BIO8sfm8XmnYWGEtKTKWYANU6eTwYo.png" group-title="Xtream BDIX",MBC BOLLYWOOD HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=mbc_bollywood_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GOLDMINES" tvg-logo="" group-title="Xtream BDIX",GOLDMINES
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GOLDMINES&sm=.m3u8
+#EXTINF:-1 tvg-id="9x_jhakaas" tvg-logo="https://i.postimg.cc/pXdKbY8s/9x-JHAKAAS.png" group-title="Xtream BDIX",9X JHAKAAS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=9x_jhakaas&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GOLDMINES.BOLLYWOOD" tvg-logo="" group-title="Xtream BDIX",GOLDMINES BOLLYWOOD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GOLDMINES.BOLLYWOOD&sm=.m3u8
+#EXTINF:-1 tvg-id="mr_bean_hd_kids" tvg-logo="https://i.ytimg.com/vi/DyFEDjFpHlw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCcYqhaiHekH0a7S_9LjPWY0-Bjog" group-title="Xtream BDIX",MR BEAN HD KIDS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=mr_bean_hd_kids&sm=.m3u8
 
-#EXTINF:-1 tvg-id="GOLDMINES.MOVIES" tvg-logo="" group-title="Xtream BDIX",GOLDMINES MOVIES
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=GOLDMINES.MOVIES&sm=.m3u8
+#EXTINF:-1 tvg-id="dw_news" tvg-logo="https://i.postimg.cc/15Yw9nrN/DW-TV.jpg" group-title="Xtream BDIX",DW NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dw_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="HI.DOST" tvg-logo="" group-title="Xtream BDIX",HI DOST
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=HI.DOST&sm=.m3u8
+#EXTINF:-1 tvg-id="goldmines" tvg-logo="" group-title="Xtream BDIX",GOLDMINES
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=goldmines&sm=.m3u8
 
-#EXTINF:-1 tvg-id="KAPPA.TV" tvg-logo="https://yt3.googleusercontent.com/LiypNGD1uy_APDj0WCjcyffOzE03tbzsOzEz0F72beFS_3CFkobG8JS4iU7FO30tdJoVE_1t=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",KAPPA TV
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=KAPPA.TV&sm=.m3u8
+#EXTINF:-1 tvg-id="goldmines_bollywood" tvg-logo="" group-title="Xtream BDIX",GOLDMINES BOLLYWOOD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=goldmines_bollywood&sm=.m3u8
 
-#EXTINF:-1 tvg-id="PTV.NEWS" tvg-logo="" group-title="Xtream BDIX",PTV NEWS
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=PTV.NEWS&sm=.m3u8
+#EXTINF:-1 tvg-id="goldmines_movies" tvg-logo="" group-title="Xtream BDIX",GOLDMINES MOVIES
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=goldmines_movies&sm=.m3u8
 
-#EXTINF:-1 tvg-id="1.SPORTS.LIVE.ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#1 SPORTS | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=1.SPORTS.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="hi_dost" tvg-logo="" group-title="Xtream BDIX",HI DOST
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=hi_dost&sm=.m3u8
 
-#EXTINF:-1 tvg-id="2.SPORTS.LIVE.ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#2 SPORTS | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=2.SPORTS.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="kappa_tv" tvg-logo="https://yt3.googleusercontent.com/LiypNGD1uy_APDj0WCjcyffOzE03tbzsOzEz0F72beFS_3CFkobG8JS4iU7FO30tdJoVE_1t=s900-c-k-c0x00ffffff-no-rj" group-title="Xtream BDIX",KAPPA TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=kappa_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="3.SPORTS.LIVE.ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#3 SPORTS | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=3.SPORTS.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="ptv_news" tvg-logo="" group-title="Xtream BDIX",PTV NEWS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ptv_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="4.SPORTS.LIVE.ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#4 SPORTS | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=4.SPORTS.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="madina_live" tvg-logo="" group-title="Xtream BDIX",MADINA LIVE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=madina_live&sm=.m3u8
 
-#EXTINF:-1 tvg-id="5.SPORTS.LIVE.ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#5 SPORTS | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=5.SPORTS.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="jamuna_tv_2" tvg-logo="https://i.postimg.cc/3x4pW8tp/Jamuna-Tv.jpg" group-title="Xtream BDIX",Jamuna TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=jamuna_tv_2&sm=.m3u8
 
-#EXTINF:-1 tvg-id="1.FOOTBALL.LIVE.ONLY" tvg-logo="https://play-lh.googleusercontent.com/P1wKLm09VA5cLjFyBfMCTQvMxGK06VX014Csbeso5TBNh3mMlyWLgWFR5wLOHCdJAek" group-title="Xtream BDIX",#1 FOOTBALL | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=1.FOOTBALL.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="ekattor_tv" tvg-logo="https://s3.aynaott.com/storage/d91767995b2f2a54852c92bbbc20daa7" group-title="Xtream BDIX",Ekattor TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekattor_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="4.FOOTBALL.LIVE.ONLY" tvg-logo="https://play-lh.googleusercontent.com/P1wKLm09VA5cLjFyBfMCTQvMxGK06VX014Csbeso5TBNh3mMlyWLgWFR5wLOHCdJAek" group-title="Xtream BDIX",#4 FOOTBALL | LIVE ONLY
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=4.FOOTBALL.LIVE.ONLY&sm=.m3u8
+#EXTINF:-1 tvg-id="star_news" tvg-logo="https://s3.aynaott.com/storage/b3564688d9964a0da7cee6174fda39ef" group-title="Xtream BDIX",Star News
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="MADINA.LIVE" tvg-logo="" group-title="Xtream BDIX",MADINA LIVE
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=MADINA.LIVE&sm=.m3u8
+#EXTINF:-1 tvg-id="news_24_bd" tvg-logo="https://i.postimg.cc/Gm8Y9LXV/News-24.png" group-title="Xtream BDIX",News 24 BD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_24_bd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TAPMAD.LIVE.1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Xtream BDIX",Tapmad [LIVE 1]
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TAPMAD.LIVE.1&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_24" tvg-logo="https://s3.aynaott.com/storage/129b0d0a02566999a0c164cd7d506e55" group-title="Xtream BDIX",Channel 24
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_24&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BTV.CTG" tvg-logo="https://s3.aynaott.com/storage/00da8a07fb26b2fb79359ee535e4c7bc" group-title="Xtream BDIX",BTV CTG
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.CTG&sm=.m3u8
+#EXTINF:-1 tvg-id="dbc_news" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="Xtream BDIX",DBC News
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dbc_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4_ubftdEwKPbHTwi4uitT6XfxkNRMiX8BM1rpLuCkfRHyJuc-Kah3SDk&s=10" group-title="Xtream BDIX",UEFA Champions League 2026-27 (only live 1)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.1&sm=.m3u8
+#EXTINF:-1 tvg-id="atn_news" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="Xtream BDIX",ATN News
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_news&sm=.m3u8
 
-#EXTINF:-1 tvg-id="UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4_ubftdEwKPbHTwi4uitT6XfxkNRMiX8BM1rpLuCkfRHyJuc-Kah3SDk&s=10" group-title="Xtream BDIX",UEFA Champions League 2026-27 (only live 2)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.2&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_i" tvg-logo="https://s3.aynaott.com/storage/8e998f20a9cc52cb8eb1f52a5bf38204" group-title="Xtream BDIX",Channel I
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_i&sm=.m3u8
 
-#EXTINF:-1 tvg-id="UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4_ubftdEwKPbHTwi4uitT6XfxkNRMiX8BM1rpLuCkfRHyJuc-Kah3SDk&s=10" group-title="Xtream BDIX",UEFA Champions League 2026-27 (only live 3)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.3&sm=.m3u8
+#EXTINF:-1 tvg-id="ntv" tvg-logo="https://i.postimg.cc/fRtXkz8P/Ntv.jpg" group-title="Xtream BDIX",NTV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ntv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4_ubftdEwKPbHTwi4uitT6XfxkNRMiX8BM1rpLuCkfRHyJuc-Kah3SDk&s=10" group-title="Xtream BDIX",UEFA Champions League 2026-27 (only live 4)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.4&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_vision" tvg-logo="https://s3.aynaott.com/storage/788ab3e49b2aa6af247722762ed6e72a" group-title="Xtream BDIX",Bangla Vision
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_vision&sm=.m3u8
 
-#EXTINF:-1 tvg-id="UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.5" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4_ubftdEwKPbHTwi4uitT6XfxkNRMiX8BM1rpLuCkfRHyJuc-Kah3SDk&s=10" group-title="Xtream BDIX",UEFA Champions League 2026-27 (only live 5)
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=UEFA.CHAMPIONS.LEAGUE.2026.27.ONLY.LIVE.5&sm=.m3u8
+#EXTINF:-1 tvg-id="rtv" tvg-logo="https://i.postimg.cc/P5pZNX6H/Rtv.jpg" group-title="Xtream BDIX",RTV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=rtv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BTV.NATIONAL.HD" tvg-logo="https://i.postimg.cc/285nRFh3/BTV.png" group-title="Xtream BDIX",BTV NATIONAL HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BTV.NATIONAL.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="atn_bangla" tvg-logo="https://s3.aynaott.com/storage/eff41809fca04f7c1da5481e135d7913" group-title="Xtream BDIX",ATN Bangla
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_bangla&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TAPMAD.LIVE.1.2" tvg-logo="http://dvltv.cc:80/images/AX17f89rnHLXM2dkOH7opBMw1lcUNqfW21hlqvc-RFAz0Kr21jUD9QTrCHNl3v4R8jYLwFsPIAwbiJkmhr_dzwMTTScvZXNKFZexnCifHhKcnNQjbRioxgSj-jW8ZwFx.png" group-title="Xtream BDIX",Tapmad [LIVE 1]
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TAPMAD.LIVE.1.2&sm=.m3u8
+#EXTINF:-1 tvg-id="etv" tvg-logo="https://s3.aynaott.com/storage/8a1af81802b0728c064c2adabcdc72c8" group-title="Xtream BDIX",ETV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=etv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="LALIGA.LIVE.1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPp4wM9qknvI3UXuCpzPAzY6Z1HFXbsTfpa6EfCtS6Zg&s=10" group-title="Xtream BDIX",LALIGA LIVE 1
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=LALIGA.LIVE.1&sm=.m3u8
+#EXTINF:-1 tvg-id="maasranga_tv" tvg-logo="https://i.postimg.cc/XYGFXjsK/MAASRANGA-TV-HD.jpg" group-title="Xtream BDIX",Maasranga TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=maasranga_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ENGLISH.PREMIER.LEAGUE.LIVE.1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6Eg52bfMMjV8KgU74VNg0UF6ku-9RMcbVe97Y5wbsNxmkB2rnL3vTrH4&s=10" group-title="Xtream BDIX",English premier League LIVE 1
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ENGLISH.PREMIER.LEAGUE.LIVE.1&sm=.m3u8
+#EXTINF:-1 tvg-id="deepto_tv" tvg-logo="https://i.postimg.cc/yYrcVgyx/Deepto-TV.jpg" group-title="Xtream BDIX",Deepto TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=deepto_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="INTERNATIONAL.LEAGUE.T20.2026.NOV.21.20.DEC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEE6IvmE8EgxyY76v1p2YzpK4ue0xkMl32Pzsh7rGUoS9qyONI_ceY-d8B&s=10" group-title="Xtream BDIX",International League T20 2026: Nov 21 – 20 Dec
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=INTERNATIONAL.LEAGUE.T20.2026.NOV.21.20.DEC&sm=.m3u8
+#EXTINF:-1 tvg-id="ekhon_tv" tvg-logo="https://i.postimg.cc/8PnM1JmM/Ekhon-TV.png" group-title="Xtream BDIX",Ekhon TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekhon_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="E24" tvg-logo="https://play-lh.googleusercontent.com/ijC_UcatyJ3INLKCwdDd9Wm1bmb5rWz6i5SYk-4wPbknB77ieSVAS7P1BtTbmfxkJ_ydWMa3jmUUYvz2yHzicg=s0-br30" group-title="Xtream BDIX",E24
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=E24&sm=.m3u8
+#EXTINF:-1 tvg-id="sa_tv" tvg-logo="https://s3.aynaott.com/storage/f710d2ff532cb7e7b75566232c5b72d3" group-title="Xtream BDIX",SA TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sa_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ENGLAND.TOUR.OF.AUSTRALIA.2026.NOV.07.DEC.02" tvg-logo="https://www.bcci.tv/matches/3607322f-ea86-4170-941e-13177ee9407b/More/opengraph-image" group-title="Xtream BDIX",England tour of Australia, 2026 Nov 07-Dec 02
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ENGLAND.TOUR.OF.AUSTRALIA.2026.NOV.07.DEC.02&sm=.m3u8
+#EXTINF:-1 tvg-id="asian_tv" tvg-logo="https://s3.aynaott.com/storage/5282cec3a2e9349b750540d658cf1b6c" group-title="Xtream BDIX",Asian TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=asian_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BANGLADESH.TOUR.OF.SOUTH.AFRICA.2026.NOV.15.DEC.13" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWgufPYZtfC5e3zY_Zcae90A3nrOVimuTHpZ1Y9c1F_4lRSgKsWT4frjOv&s=10" group-title="Xtream BDIX",Bangladesh tour of South Africa, 2026 NOv 15-Dec 13
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BANGLADESH.TOUR.OF.SOUTH.AFRICA.2026.NOV.15.DEC.13&sm=.m3u8
+#EXTINF:-1 tvg-id="gazi_tv" tvg-logo="https://i.postimg.cc/rFYx80NJ/Gazi-TV.jpg" group-title="Xtream BDIX",Gazi TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=gazi_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="NEW.ZEALAND.TOUR.OF.AUSTRALIA.2026.27.DEC.09.JAN.08" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrxvNDZQJytK3BWL8qTSFTVE1xBZc-PJEJGfetGeYR1DbwVKSw01Mb44s&s=10" group-title="Xtream BDIX",New Zealand tour of Australia, 2026-27 Dec 09- Jan 08
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NEW.ZEALAND.TOUR.OF.AUSTRALIA.2026.27.DEC.09.JAN.08&sm=.m3u8
+#EXTINF:-1 tvg-id="channel_9" tvg-logo="https://i.postimg.cc/jdjy0QPD/Channel-9.jpg" group-title="Xtream BDIX",Channel 9
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_9&sm=.m3u8
 
-#EXTINF:-1 tvg-id="SRI.LANKA.TOUR.OF.INDIA.2026.DEC.13.DEC.27" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW3HYPJczM2nWNv1m58g9lWblPG81rkG_aeQ7hzTR5PxUNFJ-cjED2OmM&s=10" group-title="Xtream BDIX",Sri Lanka tour of India, 2026 Dec 13-Dec 27
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SRI.LANKA.TOUR.OF.INDIA.2026.DEC.13.DEC.27&sm=.m3u8
+#EXTINF:-1 tvg-id="duronto_tv" tvg-logo="https://i.postimg.cc/zXPKJbFW/Duronto-TV.jpg" group-title="Xtream BDIX",Duronto TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=duronto_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ENGLAND.TOUR.OF.SOUTH.AFRICA.2026.27.DEC.17.JAN.07" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfGGH62OAHwpCXWzLvGMy9fXazsDPLO1-tYDQaT2trzyOLgOzR9cVFlWo3&s=10" group-title="Xtream BDIX",England tour of South Africa, 2026-27 Dec 17-Jan 07
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ENGLAND.TOUR.OF.SOUTH.AFRICA.2026.27.DEC.17.JAN.07&sm=.m3u8
+#EXTINF:-1 tvg-id="madani_tv" tvg-logo="https://i.postimg.cc/YCGgjrdf/Madani1664977182.jpg" group-title="Xtream BDIX",MADANI TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=madani_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZIMBABWE.TOUR.OF.INDIA.2027.JAN.03.JAN.09" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ06IPC_58wkHVqhF4EnntcUE0aKX57UDGuWojfxb_jvZoJ4kWiek26CIJ&s=10" group-title="Xtream BDIX",Zimbabwe tour of India, 2027 Jan 03 -Jan 09
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZIMBABWE.TOUR.OF.INDIA.2027.JAN.03.JAN.09&sm=.m3u8
+#EXTINF:-1 tvg-id="peace_tv_bangla_hd" tvg-logo="https://s3.aynaott.com/storage/e33b23f7dc3d39008d672952c33069d4" group-title="Xtream BDIX",Peace TV Bangla HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=peace_tv_bangla_hd&sm=.m3u8
 
-#EXTINF:-1 tvg-id="TAPMAD.LIVE.3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Xtream BDIX",Tapmad [LIVE 3]
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=TAPMAD.LIVE.3&sm=.m3u8
+#EXTINF:-1 tvg-id="bangla_tv" tvg-logo="https://i.postimg.cc/kX5W3FKP/Bangla-TV.jpg" group-title="Xtream BDIX",Bangla TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL.1.HD" tvg-logo="https://i.postimg.cc/J4hjVcZ0/Channel-1.png" group-title="Xtream BDIX",CHANNEL 1 HD
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="desh_tv" tvg-logo="https://s3.aynaott.com/storage/d10390e5434e8cb44172257abd714beb" group-title="Xtream BDIX",Desh TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=desh_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="BIG.BASH.LEAGUE.DEC.12.JAN.30" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRShchKVeCmaI6sut7Smy2d4lJtL3_o74Ntj12m2R8-vg&s=10" group-title="Xtream BDIX",Big Bash League dec 12-jan 30
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=BIG.BASH.LEAGUE.DEC.12.JAN.30&sm=.m3u8
+#EXTINF:-1 tvg-id="boishakhi_tv" tvg-logo="https://i.postimg.cc/ZKq6tFpR/Boishakhi.jpg" group-title="Xtream BDIX",Boishakhi TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=boishakhi_tv&sm=.m3u8
 
-#EXTINF:-1 tvg-id="ZOO.MOO" tvg-logo="" group-title="Xtream BDIX",Zoo Moo
-http://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=ZOO.MOO&sm=.m3u8
+#EXTINF:-1 tvg-id="mohona_tv" tvg-logo="https://i.postimg.cc/P5pZNXSy/Mohona-TV.jpg" group-title="Xtream BDIX",Mohona TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=mohona_tv&sm=.m3u8
 
+#EXTINF:-1 tvg-id="nexus_tv" tvg-logo="https://i.postimg.cc/zGbW3zxM/Nexus-TV.jpg" group-title="Xtream BDIX",NEXUS TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=nexus_tv&sm=.m3u8
+
+#EXTINF:-1 tvg-id="bijoy_tv" tvg-logo="https://i.postimg.cc/Prq1szYq/Bijoy-TV.jpg" group-title="Xtream BDIX",Bijoy TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bijoy_tv&sm=.m3u8
+
+#EXTINF:-1 tvg-id="global_tv" tvg-logo="https://i.postimg.cc/15Yw9nrB/Global-TV.png" group-title="Xtream BDIX",Global TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=global_tv&sm=.m3u8
+
+#EXTINF:-1 tvg-id="my_tv" tvg-logo="https://s3.aynaott.com/storage/c5b2c623863fbe4033d59d52ff7371ac" group-title="Xtream BDIX",My TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=my_tv&sm=.m3u8
+
+#EXTINF:-1 tvg-id="ananda_tv_2" tvg-logo="https://s3.aynaott.com/storage/897698f593fc07974fc46881a440733d" group-title="Xtream BDIX",Ananda TV
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ananda_tv_2&sm=.m3u8
+
+#EXTINF:-1 tvg-id="btv_national_hd" tvg-logo="https://s3.aynaott.com/storage/9b6f35f73a099b7a5885a970523c5f78" group-title="Xtream BDIX",BTV NATIONAL HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=btv_national_hd&sm=.m3u8
+
+#EXTINF:-1 tvg-id="btv_world" tvg-logo="https://s3.aynaott.com/storage/b30147b97d86754e4b97fc2989628391" group-title="Xtream BDIX",BTV World
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=btv_world&sm=.m3u8
+
+#EXTINF:-1 tvg-id="btv_ctg" tvg-logo="https://s3.aynaott.com/storage/00da8a07fb26b2fb79359ee535e4c7bc" group-title="Xtream BDIX",BTV CTG
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=btv_ctg&sm=.m3u8
+
+#EXTINF:-1 tvg-id="green_tv_hd" tvg-logo="https://i.postimg.cc/fRtXkz8d/Green-TV.png" group-title="Xtream BDIX",Green TV HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=green_tv_hd&sm=.m3u8
+
+#EXTINF:-1 tvg-id="btv_national_hd_2" tvg-logo="https://i.postimg.cc/285nRFh3/BTV.png" group-title="Xtream BDIX",BTV NATIONAL HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=btv_national_hd_2&sm=.m3u8
+
+#EXTINF:-1 tvg-id="e24" tvg-logo="https://play-lh.googleusercontent.com/ijC_UcatyJ3INLKCwdDd9Wm1bmb5rWz6i5SYk-4wPbknB77ieSVAS7P1BtTbmfxkJ_ydWMa3jmUUYvz2yHzicg=s0-br30" group-title="Xtream BDIX",E24
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=e24&sm=.m3u8
+
+#EXTINF:-1 tvg-id="channel_1_hd" tvg-logo="https://i.postimg.cc/J4hjVcZ0/Channel-1.png" group-title="Xtream BDIX",CHANNEL 1 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_1_hd&sm=.m3u8
+
+#EXTINF:-1 tvg-id="1_sports_live_only" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#1 SPORTS | LIVE ONLY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=1_sports_live_only&sm=.m3u8
+
+#EXTINF:-1 tvg-id="2_sports_live_only" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#2 SPORTS | LIVE ONLY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=2_sports_live_only&sm=.m3u8
+
+#EXTINF:-1 tvg-id="3_sports_live_only" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#3 SPORTS | LIVE ONLY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=3_sports_live_only&sm=.m3u8
+
+#EXTINF:-1 tvg-id="4_sports_live_only" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#4 SPORTS | LIVE ONLY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=4_sports_live_only&sm=.m3u8
+
+#EXTINF:-1 tvg-id="5_sports_live_only" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Xtream BDIX",#5 SPORTS | LIVE ONLY
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=5_sports_live_only&sm=.m3u8
+
+#EXTINF:-1 tvg-id="international_league_t20_2026_nov_21_20_dec" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEE6IvmE8EgxyY76v1p2YzpK4ue0xkMl32Pzsh7rGUoS9qyONI_ceY-d8B&s=10" group-title="Xtream BDIX",International League T20 2026: Nov 21 – 20 Dec
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=international_league_t20_2026_nov_21_20_dec&sm=.m3u8
+
+#EXTINF:-1 tvg-id="tapmad_live_1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Xtream BDIX",Tapmad [LIVE 1]
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tapmad_live_1&sm=.m3u8
+
+#EXTINF:-1 tvg-id="tapmad_live_2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Xtream BDIX",Tapmad [LIVE 2]
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tapmad_live_2&sm=.m3u8
+
+#EXTINF:-1 tvg-id="tapmad_live_3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Xtream BDIX",Tapmad [LIVE 3]
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=tapmad_live_3&sm=.m3u8
+
+#EXTINF:-1 tvg-id="big_bash_league_dec_12_jan_30" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRShchKVeCmaI6sut7Smy2d4lJtL3_o74Ntj12m2R8-vg&s=10" group-title="Xtream BDIX",Big Bash League dec 12-jan 30
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=big_bash_league_dec_12_jan_30&sm=.m3u8
+
+#EXTINF:-1 tvg-id="new_zealand_tour_of_australia_2026_27_dec_09_jan_08" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrxvNDZQJytK3BWL8qTSFTVE1xBZc-PJEJGfetGeYR1DbwVKSw01Mb44s&s=10" group-title="Xtream BDIX",New Zealand tour of Australia, 2026-27 Dec 09- Jan 08
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=new_zealand_tour_of_australia_2026_27_dec_09_jan_08&sm=.m3u8
+
+#EXTINF:-1 tvg-id="sri_lanka_tour_of_india_2026_dec_13_dec_27" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW3HYPJczM2nWNv1m58g9lWblPG81rkG_aeQ7hzTR5PxUNFJ-cjED2OmM&s=10" group-title="Xtream BDIX",Sri Lanka tour of India, 2026 Dec 13-Dec 27
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=sri_lanka_tour_of_india_2026_dec_13_dec_27&sm=.m3u8
+
+#EXTINF:-1 tvg-id="england_tour_of_south_africa_2026_27_dec_17_jan_07" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfGGH62OAHwpCXWzLvGMy9fXazsDPLO1-tYDQaT2trzyOLgOzR9cVFlWo3&s=10" group-title="Xtream BDIX",England tour of South Africa, 2026-27 Dec 17-Jan 07
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=england_tour_of_south_africa_2026_27_dec_17_jan_07&sm=.m3u8
+
+#EXTINF:-1 tvg-id="zimbabwe_tour_of_india_2027_jan_03_jan_09" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ06IPC_58wkHVqhF4EnntcUE0aKX57UDGuWojfxb_jvZoJ4kWiek26CIJ&s=10" group-title="Xtream BDIX",Zimbabwe tour of India, 2027 Jan 03 -Jan 09
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zimbabwe_tour_of_india_2027_jan_03_jan_09&sm=.m3u8
+
+#EXTINF:-1 tvg-id="zoo_moo" tvg-logo="" group-title="Xtream BDIX",Zoo Moo
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=zoo_moo&sm=.m3u8
